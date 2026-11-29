@@ -191,36 +191,36 @@
   },
   "github/farfarfun-read::gitee/farfarfun-read": {
     ".github": {
-      "dst_sha": "9f9fc3475fea7dbb7dd3c531278be83981513400",
-      "src_sha": "9f9fc3475fea7dbb7dd3c531278be83981513400"
+      "dst_sha": "28b5f4e4806468e36a16a9ae003c1c051b79862a",
+      "src_sha": "28b5f4e4806468e36a16a9ae003c1c051b79862a"
     },
     "funread": {
-      "dst_sha": "656ba09633c660b2260624dc34c472c21cc0e4df",
-      "src_sha": "656ba09633c660b2260624dc34c472c21cc0e4df"
+      "dst_sha": "912311e3cbc570d81c24ea7959c66365763c03cc",
+      "src_sha": "912311e3cbc570d81c24ea7959c66365763c03cc"
     },
     "funread-api": {
-      "dst_sha": "8b6f38a750a924b757e28d56bea659a2ccbf942e",
-      "src_sha": "8b6f38a750a924b757e28d56bea659a2ccbf942e"
+      "dst_sha": "e07dbdc36691b02502b4459712b709b32a01c414",
+      "src_sha": "e07dbdc36691b02502b4459712b709b32a01c414"
     },
     "funread-app": {
-      "dst_sha": "4b7cb7cec3de5dbff5185078df3b7fa6950d84e0",
-      "src_sha": "4b7cb7cec3de5dbff5185078df3b7fa6950d84e0"
+      "dst_sha": "6fe52a01045e99bdd7c262b4d502e216c05a8a8b",
+      "src_sha": "6fe52a01045e99bdd7c262b4d502e216c05a8a8b"
     },
     "funread-cache": {
-      "dst_sha": "560c7876e7956b4a2f765075d00ba00781f11f59",
-      "src_sha": "560c7876e7956b4a2f765075d00ba00781f11f59"
+      "dst_sha": "5ce40dc19b540bc5077d19a0fd6c7b0df4338cc0",
+      "src_sha": "5ce40dc19b540bc5077d19a0fd6c7b0df4338cc0"
     },
     "funread-client": {
-      "dst_sha": "a34b0f8c86c59b4fd4b255dde7cda42b85b25257",
-      "src_sha": "a34b0f8c86c59b4fd4b255dde7cda42b85b25257"
+      "dst_sha": "72b7e95c2c61166c6d3dc01b8b46eb9ce7c82fa7",
+      "src_sha": "72b7e95c2c61166c6d3dc01b8b46eb9ce7c82fa7"
     },
     "funread-dev": {
-      "dst_sha": "0ca12a1874dffb509e2e534b5c9ff783e4d5685e",
-      "src_sha": "0ca12a1874dffb509e2e534b5c9ff783e4d5685e"
+      "dst_sha": "96a25cef5d69f816b52cc009f18ce8f6e11ab34f",
+      "src_sha": "96a25cef5d69f816b52cc009f18ce8f6e11ab34f"
     },
     "funread-web": {
-      "dst_sha": "a3c3f2e2c0e60d7acf5d1ad3306e2394e7ca7a2c",
-      "src_sha": "a3c3f2e2c0e60d7acf5d1ad3306e2394e7ca7a2c"
+      "dst_sha": "af7423c6af66d86fc1806725115ad189762e547c",
+      "src_sha": "af7423c6af66d86fc1806725115ad189762e547c"
     },
     "legado": {
       "dst_sha": "da17bb2bed44f30b12a524c2457e32a20b16fa41",
@@ -295,8 +295,8 @@
       "src_sha": "d3cc4c620288c571a95efc898edc91f522acaa7f"
     },
     "anbeime--skill": {
-      "dst_sha": "66deb0c76e0685de23a189d96daef8368dae376e",
-      "src_sha": "66deb0c76e0685de23a189d96daef8368dae376e"
+      "dst_sha": "7087440bb8bc569a23e7f4556385d5178b488711",
+      "src_sha": "7087440bb8bc569a23e7f4556385d5178b488711"
     },
     "andrewyng--context-hub": {
       "dst_sha": "67dcbeb2eb42c808549f08397920ad58be7c2206",
@@ -467,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "955262adfbae6c5531539482352e217e06b8e247",
-      "src_sha": "955262adfbae6c5531539482352e217e06b8e247"
+      "dst_sha": "9b0a75f0490869121034d61f60ef1b7227e6f38c",
+      "src_sha": "9b0a75f0490869121034d61f60ef1b7227e6f38c"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -559,8 +559,8 @@
       "src_sha": "f3bc72568ed98706546f4789a928be64cf241b80"
     },
     "funbuild": {
-      "dst_sha": "0c35ec3e0c2c8d4b807983aaf3e6e7214d101251",
-      "src_sha": "0c35ec3e0c2c8d4b807983aaf3e6e7214d101251"
+      "dst_sha": "755874736a6791b664f30aa896d2d022544dfc20",
+      "src_sha": "755874736a6791b664f30aa896d2d022544dfc20"
     },
     "funchallenge": {
       "dst_sha": "f2dea044a667af8124578aeeb77bc779fe5773f7",
@@ -635,8 +635,8 @@
       "src_sha": "dd8fdfef67c5b829ae5a5b07c9d4ab439b3e5ffe"
     },
     "fundeploy": {
-      "dst_sha": "448844a0db514301565422b878babdb97c9aabd5",
-      "src_sha": "448844a0db514301565422b878babdb97c9aabd5"
+      "dst_sha": "b399d22da88c4b36a1d32f2615ebfef4835bcf4a",
+      "src_sha": "b399d22da88c4b36a1d32f2615ebfef4835bcf4a"
     },
     "fundev-api": {
       "dst_sha": "b6420b6c790e7d401531ca94bf6482370d4919e5",
@@ -731,8 +731,8 @@
       "src_sha": "76d3f1d1183e3aaedb000897e56e171491b72876"
     },
     "funget": {
-      "dst_sha": "7333df7eefd0fb9b1137b1fbf19c68b510f26bef",
-      "src_sha": "7333df7eefd0fb9b1137b1fbf19c68b510f26bef"
+      "dst_sha": "1cb6ad434de92643df824213df6bc0c589f8ea40",
+      "src_sha": "1cb6ad434de92643df824213df6bc0c589f8ea40"
     },
     "fungod": {
       "dst_sha": "5c3ff18d8a9f036caf49df97ccd8fa1a71057beb",
@@ -1075,8 +1075,8 @@
       "src_sha": "b1f483211ec545f5eab382ec01e16a6f8d3f6053"
     },
     "packages": {
-      "dst_sha": "9f4f097a49e861b86ab0bbb9b80a890d202101ed",
-      "src_sha": "9f4f097a49e861b86ab0bbb9b80a890d202101ed"
+      "dst_sha": "c9d6eb456e5560f7d6ca2c3ef8e44366662f920b",
+      "src_sha": "c9d6eb456e5560f7d6ca2c3ef8e44366662f920b"
     },
     "paper-agent": {
       "dst_sha": "33d60a6175104ad6a2e762e96c0c9931b92c9c80",
