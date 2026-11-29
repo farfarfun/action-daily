@@ -135,6 +135,128 @@
   "funwall": "671b1d869f48b096e9b72eaf0571b8a849e563c5",
   "funwork": "ea5868836de2338a5e21b453d9229031d1f36011",
   "funworker": "577899bf1392eb8ac0541b49f4b4c85a5a5eb48b",
+  "github/farfarfun-drive::gitee/farfarfun-drive": {
+    ".github": {
+      "dst_sha": "d028a9f8c839ad4d8c928b30e06c5cdf364db7ef",
+      "src_sha": "d028a9f8c839ad4d8c928b30e06c5cdf364db7ef"
+    },
+    "fundrive": {
+      "dst_sha": "e559108b75ecf10ab7483f19feacd1fa54fb9d35",
+      "src_sha": "e559108b75ecf10ab7483f19feacd1fa54fb9d35"
+    },
+    "fundrive-agents": {
+      "dst_sha": "53b0d7331e662815bccd56195f54a42c63af57d1",
+      "src_sha": "53b0d7331e662815bccd56195f54a42c63af57d1"
+    },
+    "fundrive-alipan": {
+      "dst_sha": "10f3dea055ba01d30707ae58719baf6e0c65562b",
+      "src_sha": "10f3dea055ba01d30707ae58719baf6e0c65562b"
+    },
+    "fundrive-api": {
+      "dst_sha": "0afa375acd93230c8d6ca869e0e9741a5b48f57a",
+      "src_sha": "0afa375acd93230c8d6ca869e0e9741a5b48f57a"
+    },
+    "fundrive-baidu": {
+      "dst_sha": "5f4996d876a70794595998d6c464ef928c63e091",
+      "src_sha": "5f4996d876a70794595998d6c464ef928c63e091"
+    },
+    "fundrive-dev": {
+      "dst_sha": "2d09782046076fa491a0c4101a13f4e4f55e9d97",
+      "src_sha": "2d09782046076fa491a0c4101a13f4e4f55e9d97"
+    },
+    "fundrive-lanzou": {
+      "dst_sha": "0f7147d756901a0da5f8ad649abcff91f9f7f16e",
+      "src_sha": "0f7147d756901a0da5f8ad649abcff91f9f7f16e"
+    },
+    "fundrive-pan115": {
+      "dst_sha": "5c68fb86353c2dbc655c480cd2a38a4573efa174",
+      "src_sha": "5c68fb86353c2dbc655c480cd2a38a4573efa174"
+    },
+    "fundrive-quark": {
+      "dst_sha": "c812d3da016800ec90d2a9acbedaef132819cb65",
+      "src_sha": "c812d3da016800ec90d2a9acbedaef132819cb65"
+    },
+    "fundrive-web": {
+      "dst_sha": "0b9328b60b752d047b457043cefb1256b925aebc",
+      "src_sha": "0b9328b60b752d047b457043cefb1256b925aebc"
+    },
+    "funlanzou": {
+      "dst_sha": "1c65c1a91c1977c4533c5af94dd46f610158ae41",
+      "src_sha": "1c65c1a91c1977c4533c5af94dd46f610158ae41"
+    },
+    "lanzou-gui": {
+      "dst_sha": "b1f483211ec545f5eab382ec01e16a6f8d3f6053",
+      "src_sha": "b1f483211ec545f5eab382ec01e16a6f8d3f6053"
+    }
+  },
+  "github/farfarfun-read::gitee/farfarfun-read": {
+    ".github": {
+      "dst_sha": "9f9fc3475fea7dbb7dd3c531278be83981513400",
+      "src_sha": "9f9fc3475fea7dbb7dd3c531278be83981513400"
+    },
+    "funread": {
+      "dst_sha": "656ba09633c660b2260624dc34c472c21cc0e4df",
+      "src_sha": "656ba09633c660b2260624dc34c472c21cc0e4df"
+    },
+    "funread-api": {
+      "dst_sha": "8b6f38a750a924b757e28d56bea659a2ccbf942e",
+      "src_sha": "8b6f38a750a924b757e28d56bea659a2ccbf942e"
+    },
+    "funread-app": {
+      "dst_sha": "4b7cb7cec3de5dbff5185078df3b7fa6950d84e0",
+      "src_sha": "4b7cb7cec3de5dbff5185078df3b7fa6950d84e0"
+    },
+    "funread-cache": {
+      "dst_sha": "560c7876e7956b4a2f765075d00ba00781f11f59",
+      "src_sha": "560c7876e7956b4a2f765075d00ba00781f11f59"
+    },
+    "funread-client": {
+      "dst_sha": "a34b0f8c86c59b4fd4b255dde7cda42b85b25257",
+      "src_sha": "a34b0f8c86c59b4fd4b255dde7cda42b85b25257"
+    },
+    "funread-dev": {
+      "dst_sha": "0ca12a1874dffb509e2e534b5c9ff783e4d5685e",
+      "src_sha": "0ca12a1874dffb509e2e534b5c9ff783e4d5685e"
+    },
+    "funread-web": {
+      "dst_sha": "a3c3f2e2c0e60d7acf5d1ad3306e2394e7ca7a2c",
+      "src_sha": "a3c3f2e2c0e60d7acf5d1ad3306e2394e7ca7a2c"
+    },
+    "legado": {
+      "dst_sha": "da17bb2bed44f30b12a524c2457e32a20b16fa41",
+      "src_sha": "da17bb2bed44f30b12a524c2457e32a20b16fa41"
+    }
+  },
+  "github/farfarfun-skill::gitee/farfarfun-skill": {
+    ".github": {
+      "dst_sha": "1d6b161935ac544409fcf0be95d62793f9ce80d4",
+      "src_sha": "1d6b161935ac544409fcf0be95d62793f9ce80d4"
+    },
+    "lang-spec-hub": {
+      "dst_sha": "3c63c0be07c2dcc4b992ab4c0efdd822bf394d27",
+      "src_sha": "3c63c0be07c2dcc4b992ab4c0efdd822bf394d27"
+    },
+    "paperclip-governance": {
+      "dst_sha": "7ad30d777572daf87111d733bd3c7117d36b22e4",
+      "src_sha": "7ad30d777572daf87111d733bd3c7117d36b22e4"
+    },
+    "project-manager": {
+      "dst_sha": "91a9fc5bafd0f2d8113c0bbc86a9751c0f79b8c2",
+      "src_sha": "91a9fc5bafd0f2d8113c0bbc86a9751c0f79b8c2"
+    },
+    "publish-skill": {
+      "dst_sha": "5003e9ad2f1e2eb366f02814e549b9ca95d34d74",
+      "src_sha": "5003e9ad2f1e2eb366f02814e549b9ca95d34d74"
+    },
+    "service-governance": {
+      "dst_sha": "d48c376f6461ddfb6274979e9ca33ef9bdbc73c7",
+      "src_sha": "d48c376f6461ddfb6274979e9ca33ef9bdbc73c7"
+    },
+    "skill-router": {
+      "dst_sha": "f4270939e00d47a9a38a7aedd911bec95eef5f99",
+      "src_sha": "f4270939e00d47a9a38a7aedd911bec95eef5f99"
+    }
+  },
   "github/farfarfun-skills::gitee/farfarfun-skills": {
     ".github": {
       "dst_sha": "7dbed8abab3d8782dbbc3614a879e205d89d0ad3",
@@ -161,8 +283,8 @@
       "src_sha": "e74a11ccdb38b98d15c9f9545787c907dd15f0ab"
     },
     "action-daily": {
-      "dst_sha": "3a7c288b2052f62420034940f4e7bf83bccb0e43",
-      "src_sha": "3a7c288b2052f62420034940f4e7bf83bccb0e43"
+      "dst_sha": "9e6d1fbcd35e5907d8953f322466a9081eb3a317",
+      "src_sha": "9e6d1fbcd35e5907d8953f322466a9081eb3a317"
     },
     "addyosmani--agent-skills": {
       "dst_sha": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
@@ -173,8 +295,8 @@
       "src_sha": "d3cc4c620288c571a95efc898edc91f522acaa7f"
     },
     "anbeime--skill": {
-      "dst_sha": "973ee86790a6b0779b0027b0f440b599d4c5a6f7",
-      "src_sha": "973ee86790a6b0779b0027b0f440b599d4c5a6f7"
+      "dst_sha": "66deb0c76e0685de23a189d96daef8368dae376e",
+      "src_sha": "66deb0c76e0685de23a189d96daef8368dae376e"
     },
     "andrewyng--context-hub": {
       "dst_sha": "67dcbeb2eb42c808549f08397920ad58be7c2206",
@@ -245,6 +367,96 @@
       "src_sha": "8a6972ba36959aaf3e7d6803fe6fb560f86aa823"
     }
   },
+  "github/farfarfun-utools::gitee/farfarfun-utools": {
+    ".github": {
+      "dst_sha": "d04ace410d8f5aa115daacd947cea2f40c9f3292",
+      "src_sha": "d04ace410d8f5aa115daacd947cea2f40c9f3292"
+    },
+    "orbit-launcher": {
+      "dst_sha": "39d1cd3c9029217a74a953f4c8c70bfff71447c0",
+      "src_sha": "39d1cd3c9029217a74a953f4c8c70bfff71447c0"
+    },
+    "utools-agents": {
+      "dst_sha": "1da73ae6a246154d5042be3ec1dc5395b685f217",
+      "src_sha": "1da73ae6a246154d5042be3ec1dc5395b685f217"
+    },
+    "utools-dev": {
+      "dst_sha": "cbd2c3c25ee65b73ade0c2b363c1ea7ce55e822a",
+      "src_sha": "cbd2c3c25ee65b73ade0c2b363c1ea7ce55e822a"
+    },
+    "utools-funcalc": {
+      "dst_sha": "bb9a3342dc11d6a88eecd80ea4d9fe93fc61057c",
+      "src_sha": "bb9a3342dc11d6a88eecd80ea4d9fe93fc61057c"
+    },
+    "utools-funcalendar": {
+      "dst_sha": "5b75bff3fe80f3dc45ac8af7f2a2f74d813e4d8d",
+      "src_sha": "5b75bff3fe80f3dc45ac8af7f2a2f74d813e4d8d"
+    },
+    "utools-funchat": {
+      "dst_sha": "eeb4293b44dea3ff3cd4b81929531852a8d999d6",
+      "src_sha": "eeb4293b44dea3ff3cd4b81929531852a8d999d6"
+    },
+    "utools-funcolor": {
+      "dst_sha": "97c3fc5ee718eb53bd9d1d79b7dd402090f6319e",
+      "src_sha": "97c3fc5ee718eb53bd9d1d79b7dd402090f6319e"
+    },
+    "utools-fundata": {
+      "dst_sha": "dfc57c929cd73b90c7f20d74159e7079da78aa53",
+      "src_sha": "dfc57c929cd73b90c7f20d74159e7079da78aa53"
+    },
+    "utools-fundoc": {
+      "dst_sha": "2be589467ae9ef2cf666b537f9944c72fd92f9dc",
+      "src_sha": "2be589467ae9ef2cf666b537f9944c72fd92f9dc"
+    },
+    "utools-funimage": {
+      "dst_sha": "fd96c8cb42b7df3e2c0a84296265aa8b2ce4b324",
+      "src_sha": "fd96c8cb42b7df3e2c0a84296265aa8b2ce4b324"
+    },
+    "utools-funjson": {
+      "dst_sha": "52a237d4e0f3b6896b5c7c0f3514fd478127387a",
+      "src_sha": "52a237d4e0f3b6896b5c7c0f3514fd478127387a"
+    },
+    "utools-funlink": {
+      "dst_sha": "9241f9d6e1f7e832e7c2d737640c91213b7ba338",
+      "src_sha": "9241f9d6e1f7e832e7c2d737640c91213b7ba338"
+    },
+    "utools-funmeme": {
+      "dst_sha": "fa35203fd5bb2be310357e5e5444beccd8a6780c",
+      "src_sha": "fa35203fd5bb2be310357e5e5444beccd8a6780c"
+    },
+    "utools-funotp": {
+      "dst_sha": "fe9be8f4b4d8a5472399644c6fa26e94413500ba",
+      "src_sha": "fe9be8f4b4d8a5472399644c6fa26e94413500ba"
+    },
+    "utools-funqr": {
+      "dst_sha": "3db6969d0fc6ad5b14d26511fe373453f77c58d9",
+      "src_sha": "3db6969d0fc6ad5b14d26511fe373453f77c58d9"
+    },
+    "utools-funsecret": {
+      "dst_sha": "be8adb8142e242d4314446b2052afa7dd7e94dd9",
+      "src_sha": "be8adb8142e242d4314446b2052afa7dd7e94dd9"
+    },
+    "utools-funtime": {
+      "dst_sha": "f61237eadd54ab8fad7ca54d14fd5abb85b85a94",
+      "src_sha": "f61237eadd54ab8fad7ca54d14fd5abb85b85a94"
+    },
+    "utools-funvideo": {
+      "dst_sha": "fb0f9034cbb60d396d2a009e7b5b488402643df8",
+      "src_sha": "fb0f9034cbb60d396d2a009e7b5b488402643df8"
+    },
+    "utools-mobile": {
+      "dst_sha": "fd4e4643978a2b45ff92acf2110e3e10ea85a5fb",
+      "src_sha": "fd4e4643978a2b45ff92acf2110e3e10ea85a5fb"
+    },
+    "utools-plugins": {
+      "dst_sha": "a19fda5797d658c45d1c1e12d4756840eb5bf201",
+      "src_sha": "a19fda5797d658c45d1c1e12d4756840eb5bf201"
+    },
+    "utools-shots": {
+      "dst_sha": "9d417f8c857326da5094500c799aa056808169c7",
+      "src_sha": "9d417f8c857326da5094500c799aa056808169c7"
+    }
+  },
   "github/farfarfun::gitee/farfarfun": {
     ".github": {
       "dst_sha": "4103663bf5c291a60ecf708a717d57d8f188759a",
@@ -255,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "b5b128717d88392d05df96b87221c9ad1ecc0e73",
-      "src_sha": "b5b128717d88392d05df96b87221c9ad1ecc0e73"
+      "dst_sha": "955262adfbae6c5531539482352e217e06b8e247",
+      "src_sha": "955262adfbae6c5531539482352e217e06b8e247"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
