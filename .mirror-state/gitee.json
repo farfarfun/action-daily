@@ -135,6 +135,116 @@
   "funwall": "671b1d869f48b096e9b72eaf0571b8a849e563c5",
   "funwork": "ea5868836de2338a5e21b453d9229031d1f36011",
   "funworker": "577899bf1392eb8ac0541b49f4b4c85a5a5eb48b",
+  "github/farfarfun-skills::gitee/farfarfun-skills": {
+    ".github": {
+      "dst_sha": "7dbed8abab3d8782dbbc3614a879e205d89d0ad3",
+      "src_sha": "7dbed8abab3d8782dbbc3614a879e205d89d0ad3"
+    },
+    "Agents365-ai--drawio-skill": {
+      "dst_sha": "1aee7e2e5015bc222074251daa617a20cdbe00c4",
+      "src_sha": "1aee7e2e5015bc222074251daa617a20cdbe00c4"
+    },
+    "ComposioHQ--awesome-claude-skills": {
+      "dst_sha": "be2a406907dbc61b73e6827ded415c96139d13a2",
+      "src_sha": "be2a406907dbc61b73e6827ded415c96139d13a2"
+    },
+    "ConardLi--garden-skills": {
+      "dst_sha": "f2d7adeaf53dcce3d0eb19cbffe8c04f4c636c2a",
+      "src_sha": "f2d7adeaf53dcce3d0eb19cbffe8c04f4c636c2a"
+    },
+    "JimLiu--baoyu-skills": {
+      "dst_sha": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
+      "src_sha": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c"
+    },
+    "JuliusBrussee--caveman": {
+      "dst_sha": "e74a11ccdb38b98d15c9f9545787c907dd15f0ab",
+      "src_sha": "e74a11ccdb38b98d15c9f9545787c907dd15f0ab"
+    },
+    "action-daily": {
+      "dst_sha": "3a7c288b2052f62420034940f4e7bf83bccb0e43",
+      "src_sha": "3a7c288b2052f62420034940f4e7bf83bccb0e43"
+    },
+    "addyosmani--agent-skills": {
+      "dst_sha": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
+      "src_sha": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74"
+    },
+    "alirezarezvani--claude-skills": {
+      "dst_sha": "d3cc4c620288c571a95efc898edc91f522acaa7f",
+      "src_sha": "d3cc4c620288c571a95efc898edc91f522acaa7f"
+    },
+    "anbeime--skill": {
+      "dst_sha": "973ee86790a6b0779b0027b0f440b599d4c5a6f7",
+      "src_sha": "973ee86790a6b0779b0027b0f440b599d4c5a6f7"
+    },
+    "andrewyng--context-hub": {
+      "dst_sha": "67dcbeb2eb42c808549f08397920ad58be7c2206",
+      "src_sha": "67dcbeb2eb42c808549f08397920ad58be7c2206"
+    },
+    "anthropics--skills": {
+      "dst_sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba",
+      "src_sha": "e4bb5d960d87126ff3b3a8af1a104b7db67560ba"
+    },
+    "dietrichgebert--ponytail": {
+      "dst_sha": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
+      "src_sha": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10"
+    },
+    "farfarfun-skill--lang-spec-hub": {
+      "dst_sha": "3c63c0be07c2dcc4b992ab4c0efdd822bf394d27",
+      "src_sha": "3c63c0be07c2dcc4b992ab4c0efdd822bf394d27"
+    },
+    "farfarfun-skill--paperclip-governance": {
+      "dst_sha": "7ad30d777572daf87111d733bd3c7117d36b22e4",
+      "src_sha": "7ad30d777572daf87111d733bd3c7117d36b22e4"
+    },
+    "farfarfun-skill--project-manager": {
+      "dst_sha": "91a9fc5bafd0f2d8113c0bbc86a9751c0f79b8c2",
+      "src_sha": "91a9fc5bafd0f2d8113c0bbc86a9751c0f79b8c2"
+    },
+    "farfarfun-skill--service-governance": {
+      "dst_sha": "d48c376f6461ddfb6274979e9ca33ef9bdbc73c7",
+      "src_sha": "d48c376f6461ddfb6274979e9ca33ef9bdbc73c7"
+    },
+    "heydamir--unslop": {
+      "dst_sha": "620163eedb3529d9cd23a3994ed8d287d06f760d",
+      "src_sha": "620163eedb3529d9cd23a3994ed8d287d06f760d"
+    },
+    "ibelick--ui-skills": {
+      "dst_sha": "49289efa4ce27c3c174f9c90731c6ce4013830eb",
+      "src_sha": "49289efa4ce27c3c174f9c90731c6ce4013830eb"
+    },
+    "jakubkrehel--skills": {
+      "dst_sha": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
+      "src_sha": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578"
+    },
+    "mattpocock--skills": {
+      "dst_sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
+      "src_sha": "bbadaa631c37af594e5a05c9cefacd9956136b18"
+    },
+    "paperclipai--paperclip": {
+      "dst_sha": "629281b1e8a4bae014d682a99aa6cd790508414d",
+      "src_sha": "629281b1e8a4bae014d682a99aa6cd790508414d"
+    },
+    "tt-a1i--archify": {
+      "dst_sha": "b42e7d7fd769f47159b5894609b25201b4ce6064",
+      "src_sha": "b42e7d7fd769f47159b5894609b25201b4ce6064"
+    },
+    "vercel-labs--agent-skills": {
+      "dst_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
+      "src_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+    },
+    "vercel-labs--skills": {
+      "dst_sha": "e7fd0e9e52f029fe87729d8185cb8caf7049f678",
+      "src_sha": "e7fd0e9e52f029fe87729d8185cb8caf7049f678"
+    },
+    "wshobson--agents": {
+      "dst_sha": "c96b5f6552dba32e4492307493ee613581430715",
+      "src_sha": "c96b5f6552dba32e4492307493ee613581430715"
+    },
+    "yizhiyanhua-ai--fireworks-tech-graph": {
+      "dst_sha": "8a6972ba36959aaf3e7d6803fe6fb560f86aa823",
+      "src_sha": "8a6972ba36959aaf3e7d6803fe6fb560f86aa823"
+    }
+  },
   "github/farfarfun::gitee/farfarfun": {
     ".github": {
       "dst_sha": "4103663bf5c291a60ecf708a717d57d8f188759a",

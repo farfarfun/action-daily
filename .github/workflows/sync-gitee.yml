@@ -10,7 +10,7 @@ name: Mirror to Gitee
 #
 # 表达式整条写在一行：`${{ }}` 里带真换行是没有文档保证的，YAML 这边一不小心
 # （续行缩进比首行深）就会把换行原样留下来喂进去。
-run-name: "Mirror to Gitee（${{ (github.event.schedule == '53 19 * * *' || inputs.full == true || github.event.client_payload.full == true) && '全量' || '增量' }}）"
+run-name: "Mirror to Gitee（${{ (github.event.schedule == '53 19 * * *' || inputs.full == true || github.event.client_payload.full == true) && '全量' || '增量' }}${{ inputs.org && inputs.org != 'all' && format(' / {0}', inputs.org) || '' }}）"
 
 on:
   push:
@@ -23,10 +23,9 @@ on:
   # 12~18 次（均值约 16）。而且四个各自拿到三五次，跟各自请求 96 次还是 13 次
   # 无关——分蛋糕的是「有几个 cron workflow」，不是「请求了多少次」。
   #
-  # 所以：**往这儿加 cron 不会让同步变勤，只会把别人的份也摊薄。**要让它跑得勤
-  # 一点，正确的做法是走 workflow_dispatch / repository_dispatch——那两个是文档
-  # 明确说「一定会创建运行」的，不受上面这套配额约束。merge-automation-prs 末尾
-  # 就有一步在替这儿打（它自己摇到的时间片分一点过来）。
+  # 所以：**往这儿加 cron 不会让同步变勤，只会把别人的份也摊薄。**所有 farfarfun
+  # 子组织也统一合进这一个 workflow（每组织一个独立 step，共用同一个 state 文件的
+  # <src>::<dst> 命名空间），不新开带 cron 的 workflow。
   schedule:
     - cron: "17 */2 * * *"  # 增量；实测约每 5 小时轮到一次
     - cron: "53 19 * * *"   # 全量（03:53 Asia/Shanghai），重新逐仓库核对、修掉增量跑留下的状态漂移
@@ -38,6 +37,18 @@ on:
         description: 'Force a full sync (ignore the state file for skip decisions)'
         type: boolean
         default: false
+      org:
+        description: 'Target org to sync (default: all)'
+        type: choice
+        default: all
+        options:
+          - all
+          - farfarfun
+          - farfarfun-drive
+          - farfarfun-read
+          - farfarfun-skill
+          - farfarfun-skills
+          - farfarfun-utools
 
 permissions:
   contents: write
@@ -50,7 +61,7 @@ concurrency:
 jobs:
   mirror:
     runs-on: ubuntu-latest
-    # 129+ 个仓库全量 force-push 镜像，个别大仓库单仓库重试三次就要吃掉较长时间；
+    # 多组织全量 force-push 镜像，个别大仓库单仓库重试三次就要吃掉较长时间；
     # 全量档留够余量，增量档大部分仓库会被 state 文件短路，不需要这么久。
     # 判断条件必须和下面「Decide incremental vs full sync」那步一字不差，否则
     # 点名要的全量会被卡在 60 分钟上——原先漏了 inputs.full，手动全量就是这样。
@@ -60,20 +71,48 @@ jobs:
     steps:
       - uses: actions/checkout@v4
 
-      - name: List farfarfun's public repos, excluding the huge chinese-poetry fork
+      - name: List public repos for each org
         id: repos
         env:
           GH_TOKEN: ${{ secrets.ACTION_GITHUB_TOKEN }}
+          TARGET_ORG: ${{ inputs.org || 'all' }}
         run: |
           set -euo pipefail
-          # chinese-poetry 是 fork 来的第三方数据集（~237MB，非 farfarfun 原创
-          # 内容），push 到 Gitee 经常单次超时，直接排除。
           # 用带 token 的 orgs/.../repos?type=public 而不是匿名 API：匿名 60
-          # 次/小时的额度对 129+ 个仓库的逐仓库校验远远不够；type=public 保证
-          # 即使 token 能看到私有仓库，也不会被列进来同步到 Gitee。
-          names=$(gh api "orgs/farfarfun/repos" --method GET -f type=public --paginate --jq '.[].name' \
-            | grep -vx 'chinese-poetry' | paste -sd, -)
-          echo "repo-names=$names" >> "$GITHUB_OUTPUT"
+          # 次/小时的额度对两百来个仓库远远不够；type=public 保证即使 token 能看到
+          # 私有仓库，也不会被列进来同步到 Gitee。
+          #
+          # farfarfun 下排除 chinese-poetry（fork 来的 ~237MB 第三方数据集，非原创，
+          # push 到 Gitee 经常单次超时）。
+          orgs=(
+            farfarfun
+            farfarfun-drive
+            farfarfun-read
+            farfarfun-skill
+            farfarfun-skills
+            farfarfun-utools
+          )
+
+          for org in "${orgs[@]}"; do
+            if [[ "$TARGET_ORG" != "all" && "$TARGET_ORG" != "$org" ]]; then
+              echo "${org}=" >> "$GITHUB_OUTPUT"
+              continue
+            fi
+
+            if [[ "$org" == "farfarfun" ]]; then
+              names=$(gh api "orgs/${org}/repos" --method GET -f type=public --paginate --jq '.[].name' \
+                | grep -vx 'chinese-poetry' | paste -sd, - || true)
+            else
+              names=$(gh api "orgs/${org}/repos" --method GET -f type=public --paginate --jq '.[].name' \
+                | paste -sd, - || true)
+            fi
+            echo "${org}=${names}" >> "$GITHUB_OUTPUT"
+            count=0
+            if [[ -n "$names" ]]; then
+              count=$(tr ',' '\n' <<<"$names" | wc -l)
+            fi
+            echo "${org}: ${count} public repos"
+          done
 
       - name: Decide incremental vs full sync
         id: mode
@@ -95,8 +134,10 @@ jobs:
             echo "workers=4" >> "$GITHUB_OUTPUT"
           fi
 
-      - name: Mirror farfarfun public repositories to Gitee
-        if: always() && steps.repos.outputs.repo-names != ''
+      - name: Mirror farfarfun to Gitee
+        id: mirror-farfarfun
+        if: steps.repos.outputs.farfarfun != ''
+        continue-on-error: true
         uses: farfarfun-action/mirror-repo@v1.3.0
         with:
           src: github/farfarfun
@@ -104,7 +145,87 @@ jobs:
           src_token: ${{ secrets.ACTION_GITHUB_TOKEN }}
           dst_key: ${{ secrets.GITEE_RSA_PRIVATE_KEY }}
           dst_token: ${{ secrets.GITEE_TOKEN }}
-          repo-names: ${{ steps.repos.outputs.repo-names }}
+          repo-names: ${{ steps.repos.outputs.farfarfun }}
+          state-file: .mirror-state/gitee.json
+          incremental: ${{ steps.mode.outputs.incremental }}
+          workers: ${{ steps.mode.outputs.workers }}
+
+      - name: Mirror farfarfun-drive to Gitee
+        id: mirror-drive
+        if: steps.repos.outputs.farfarfun-drive != ''
+        continue-on-error: true
+        uses: farfarfun-action/mirror-repo@v1.3.0
+        with:
+          src: github/farfarfun-drive
+          dst: gitee/farfarfun-drive
+          src_token: ${{ secrets.ACTION_GITHUB_TOKEN }}
+          dst_key: ${{ secrets.GITEE_RSA_PRIVATE_KEY }}
+          dst_token: ${{ secrets.GITEE_TOKEN }}
+          repo-names: ${{ steps.repos.outputs.farfarfun-drive }}
+          state-file: .mirror-state/gitee.json
+          incremental: ${{ steps.mode.outputs.incremental }}
+          workers: ${{ steps.mode.outputs.workers }}
+
+      - name: Mirror farfarfun-read to Gitee
+        id: mirror-read
+        if: steps.repos.outputs.farfarfun-read != ''
+        continue-on-error: true
+        uses: farfarfun-action/mirror-repo@v1.3.0
+        with:
+          src: github/farfarfun-read
+          dst: gitee/farfarfun-read
+          src_token: ${{ secrets.ACTION_GITHUB_TOKEN }}
+          dst_key: ${{ secrets.GITEE_RSA_PRIVATE_KEY }}
+          dst_token: ${{ secrets.GITEE_TOKEN }}
+          repo-names: ${{ steps.repos.outputs.farfarfun-read }}
+          state-file: .mirror-state/gitee.json
+          incremental: ${{ steps.mode.outputs.incremental }}
+          workers: ${{ steps.mode.outputs.workers }}
+
+      - name: Mirror farfarfun-skill to Gitee
+        id: mirror-skill
+        if: steps.repos.outputs.farfarfun-skill != ''
+        continue-on-error: true
+        uses: farfarfun-action/mirror-repo@v1.3.0
+        with:
+          src: github/farfarfun-skill
+          dst: gitee/farfarfun-skill
+          src_token: ${{ secrets.ACTION_GITHUB_TOKEN }}
+          dst_key: ${{ secrets.GITEE_RSA_PRIVATE_KEY }}
+          dst_token: ${{ secrets.GITEE_TOKEN }}
+          repo-names: ${{ steps.repos.outputs.farfarfun-skill }}
+          state-file: .mirror-state/gitee.json
+          incremental: ${{ steps.mode.outputs.incremental }}
+          workers: ${{ steps.mode.outputs.workers }}
+
+      - name: Mirror farfarfun-skills to Gitee
+        id: mirror-skills
+        if: steps.repos.outputs.farfarfun-skills != ''
+        continue-on-error: true
+        uses: farfarfun-action/mirror-repo@v1.3.0
+        with:
+          src: github/farfarfun-skills
+          dst: gitee/farfarfun-skills
+          src_token: ${{ secrets.ACTION_GITHUB_TOKEN }}
+          dst_key: ${{ secrets.GITEE_RSA_PRIVATE_KEY }}
+          dst_token: ${{ secrets.GITEE_TOKEN }}
+          repo-names: ${{ steps.repos.outputs.farfarfun-skills }}
+          state-file: .mirror-state/gitee.json
+          incremental: ${{ steps.mode.outputs.incremental }}
+          workers: ${{ steps.mode.outputs.workers }}
+
+      - name: Mirror farfarfun-utools to Gitee
+        id: mirror-utools
+        if: steps.repos.outputs.farfarfun-utools != ''
+        continue-on-error: true
+        uses: farfarfun-action/mirror-repo@v1.3.0
+        with:
+          src: github/farfarfun-utools
+          dst: gitee/farfarfun-utools
+          src_token: ${{ secrets.ACTION_GITHUB_TOKEN }}
+          dst_key: ${{ secrets.GITEE_RSA_PRIVATE_KEY }}
+          dst_token: ${{ secrets.GITEE_TOKEN }}
+          repo-names: ${{ steps.repos.outputs.farfarfun-utools }}
           state-file: .mirror-state/gitee.json
           incremental: ${{ steps.mode.outputs.incremental }}
           workers: ${{ steps.mode.outputs.workers }}
@@ -142,3 +263,27 @@ jobs:
             gh pr close "$old_pr" --delete-branch \
               --comment "已由更新的镜像状态 PR 取代。"
           done
+
+      - name: Check mirror outcomes
+        if: always()
+        env:
+          OUTCOME_FARFARFUN: ${{ steps.mirror-farfarfun.outcome }}
+          OUTCOME_DRIVE: ${{ steps.mirror-drive.outcome }}
+          OUTCOME_READ: ${{ steps.mirror-read.outcome }}
+          OUTCOME_SKILL: ${{ steps.mirror-skill.outcome }}
+          OUTCOME_SKILLS: ${{ steps.mirror-skills.outcome }}
+          OUTCOME_UTOOLS: ${{ steps.mirror-utools.outcome }}
+        run: |
+          set -euo pipefail
+          failed=()
+          [[ "$OUTCOME_FARFARFUN" == "failure" ]] && failed+=(farfarfun)
+          [[ "$OUTCOME_DRIVE" == "failure" ]] && failed+=(farfarfun-drive)
+          [[ "$OUTCOME_READ" == "failure" ]] && failed+=(farfarfun-read)
+          [[ "$OUTCOME_SKILL" == "failure" ]] && failed+=(farfarfun-skill)
+          [[ "$OUTCOME_SKILLS" == "failure" ]] && failed+=(farfarfun-skills)
+          [[ "$OUTCOME_UTOOLS" == "failure" ]] && failed+=(farfarfun-utools)
+
+          if (( ${#failed[@]} > 0 )); then
+            echo "::error::Mirror failed for org(s): ${failed[*]}"
+            exit 1
+          fi
