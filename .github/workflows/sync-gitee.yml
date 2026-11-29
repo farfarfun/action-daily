@@ -138,7 +138,8 @@ jobs:
         id: mirror-farfarfun
         if: steps.repos.outputs.farfarfun != ''
         continue-on-error: true
-        uses: farfarfun-action/mirror-repo@v1.3.0
+        timeout-minutes: 25
+        uses: farfarfun-action/mirror-repo@v1.3.1
         with:
           src: github/farfarfun
           dst: gitee/farfarfun
@@ -154,7 +155,8 @@ jobs:
         id: mirror-drive
         if: steps.repos.outputs.farfarfun-drive != ''
         continue-on-error: true
-        uses: farfarfun-action/mirror-repo@v1.3.0
+        timeout-minutes: 25
+        uses: farfarfun-action/mirror-repo@v1.3.1
         with:
           src: github/farfarfun-drive
           dst: gitee/farfarfun-drive
@@ -170,7 +172,8 @@ jobs:
         id: mirror-read
         if: steps.repos.outputs.farfarfun-read != ''
         continue-on-error: true
-        uses: farfarfun-action/mirror-repo@v1.3.0
+        timeout-minutes: 25
+        uses: farfarfun-action/mirror-repo@v1.3.1
         with:
           src: github/farfarfun-read
           dst: gitee/farfarfun-read
@@ -186,7 +189,8 @@ jobs:
         id: mirror-skill
         if: steps.repos.outputs.farfarfun-skill != ''
         continue-on-error: true
-        uses: farfarfun-action/mirror-repo@v1.3.0
+        timeout-minutes: 25
+        uses: farfarfun-action/mirror-repo@v1.3.1
         with:
           src: github/farfarfun-skill
           dst: gitee/farfarfun-skill
@@ -202,7 +206,8 @@ jobs:
         id: mirror-skills
         if: steps.repos.outputs.farfarfun-skills != ''
         continue-on-error: true
-        uses: farfarfun-action/mirror-repo@v1.3.0
+        timeout-minutes: 25
+        uses: farfarfun-action/mirror-repo@v1.3.1
         with:
           src: github/farfarfun-skills
           dst: gitee/farfarfun-skills
@@ -218,7 +223,8 @@ jobs:
         id: mirror-utools
         if: steps.repos.outputs.farfarfun-utools != ''
         continue-on-error: true
-        uses: farfarfun-action/mirror-repo@v1.3.0
+        timeout-minutes: 25
+        uses: farfarfun-action/mirror-repo@v1.3.1
         with:
           src: github/farfarfun-utools
           dst: gitee/farfarfun-utools
