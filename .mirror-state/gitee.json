@@ -135,6 +135,128 @@
   "funwall": "671b1d869f48b096e9b72eaf0571b8a849e563c5",
   "funwork": "ea5868836de2338a5e21b453d9229031d1f36011",
   "funworker": "577899bf1392eb8ac0541b49f4b4c85a5a5eb48b",
+  "github/farfarfun-drive::gitee/farfarfun-drive": {
+    ".github": {
+      "dst_sha": "d028a9f8c839ad4d8c928b30e06c5cdf364db7ef",
+      "src_sha": "d028a9f8c839ad4d8c928b30e06c5cdf364db7ef"
+    },
+    "fundrive": {
+      "dst_sha": "e559108b75ecf10ab7483f19feacd1fa54fb9d35",
+      "src_sha": "e559108b75ecf10ab7483f19feacd1fa54fb9d35"
+    },
+    "fundrive-agents": {
+      "dst_sha": "53b0d7331e662815bccd56195f54a42c63af57d1",
+      "src_sha": "53b0d7331e662815bccd56195f54a42c63af57d1"
+    },
+    "fundrive-alipan": {
+      "dst_sha": "10f3dea055ba01d30707ae58719baf6e0c65562b",
+      "src_sha": "10f3dea055ba01d30707ae58719baf6e0c65562b"
+    },
+    "fundrive-api": {
+      "dst_sha": "0afa375acd93230c8d6ca869e0e9741a5b48f57a",
+      "src_sha": "0afa375acd93230c8d6ca869e0e9741a5b48f57a"
+    },
+    "fundrive-baidu": {
+      "dst_sha": "5f4996d876a70794595998d6c464ef928c63e091",
+      "src_sha": "5f4996d876a70794595998d6c464ef928c63e091"
+    },
+    "fundrive-dev": {
+      "dst_sha": "2d09782046076fa491a0c4101a13f4e4f55e9d97",
+      "src_sha": "2d09782046076fa491a0c4101a13f4e4f55e9d97"
+    },
+    "fundrive-lanzou": {
+      "dst_sha": "0f7147d756901a0da5f8ad649abcff91f9f7f16e",
+      "src_sha": "0f7147d756901a0da5f8ad649abcff91f9f7f16e"
+    },
+    "fundrive-pan115": {
+      "dst_sha": "5c68fb86353c2dbc655c480cd2a38a4573efa174",
+      "src_sha": "5c68fb86353c2dbc655c480cd2a38a4573efa174"
+    },
+    "fundrive-quark": {
+      "dst_sha": "c812d3da016800ec90d2a9acbedaef132819cb65",
+      "src_sha": "c812d3da016800ec90d2a9acbedaef132819cb65"
+    },
+    "fundrive-web": {
+      "dst_sha": "0b9328b60b752d047b457043cefb1256b925aebc",
+      "src_sha": "0b9328b60b752d047b457043cefb1256b925aebc"
+    },
+    "funlanzou": {
+      "dst_sha": "1c65c1a91c1977c4533c5af94dd46f610158ae41",
+      "src_sha": "1c65c1a91c1977c4533c5af94dd46f610158ae41"
+    },
+    "lanzou-gui": {
+      "dst_sha": "b1f483211ec545f5eab382ec01e16a6f8d3f6053",
+      "src_sha": "b1f483211ec545f5eab382ec01e16a6f8d3f6053"
+    }
+  },
+  "github/farfarfun-read::gitee/farfarfun-read": {
+    ".github": {
+      "dst_sha": "9f9fc3475fea7dbb7dd3c531278be83981513400",
+      "src_sha": "9f9fc3475fea7dbb7dd3c531278be83981513400"
+    },
+    "funread": {
+      "dst_sha": "656ba09633c660b2260624dc34c472c21cc0e4df",
+      "src_sha": "656ba09633c660b2260624dc34c472c21cc0e4df"
+    },
+    "funread-api": {
+      "dst_sha": "8b6f38a750a924b757e28d56bea659a2ccbf942e",
+      "src_sha": "8b6f38a750a924b757e28d56bea659a2ccbf942e"
+    },
+    "funread-app": {
+      "dst_sha": "4b7cb7cec3de5dbff5185078df3b7fa6950d84e0",
+      "src_sha": "4b7cb7cec3de5dbff5185078df3b7fa6950d84e0"
+    },
+    "funread-cache": {
+      "dst_sha": "560c7876e7956b4a2f765075d00ba00781f11f59",
+      "src_sha": "560c7876e7956b4a2f765075d00ba00781f11f59"
+    },
+    "funread-client": {
+      "dst_sha": "a34b0f8c86c59b4fd4b255dde7cda42b85b25257",
+      "src_sha": "a34b0f8c86c59b4fd4b255dde7cda42b85b25257"
+    },
+    "funread-dev": {
+      "dst_sha": "0ca12a1874dffb509e2e534b5c9ff783e4d5685e",
+      "src_sha": "0ca12a1874dffb509e2e534b5c9ff783e4d5685e"
+    },
+    "funread-web": {
+      "dst_sha": "a3c3f2e2c0e60d7acf5d1ad3306e2394e7ca7a2c",
+      "src_sha": "a3c3f2e2c0e60d7acf5d1ad3306e2394e7ca7a2c"
+    },
+    "legado": {
+      "dst_sha": "da17bb2bed44f30b12a524c2457e32a20b16fa41",
+      "src_sha": "da17bb2bed44f30b12a524c2457e32a20b16fa41"
+    }
+  },
+  "github/farfarfun-skill::gitee/farfarfun-skill": {
+    ".github": {
+      "dst_sha": "1d6b161935ac544409fcf0be95d62793f9ce80d4",
+      "src_sha": "1d6b161935ac544409fcf0be95d62793f9ce80d4"
+    },
+    "lang-spec-hub": {
+      "dst_sha": "3c63c0be07c2dcc4b992ab4c0efdd822bf394d27",
+      "src_sha": "3c63c0be07c2dcc4b992ab4c0efdd822bf394d27"
+    },
+    "paperclip-governance": {
+      "dst_sha": "7ad30d777572daf87111d733bd3c7117d36b22e4",
+      "src_sha": "7ad30d777572daf87111d733bd3c7117d36b22e4"
+    },
+    "project-manager": {
+      "dst_sha": "91a9fc5bafd0f2d8113c0bbc86a9751c0f79b8c2",
+      "src_sha": "91a9fc5bafd0f2d8113c0bbc86a9751c0f79b8c2"
+    },
+    "publish-skill": {
+      "dst_sha": "5003e9ad2f1e2eb366f02814e549b9ca95d34d74",
+      "src_sha": "5003e9ad2f1e2eb366f02814e549b9ca95d34d74"
+    },
+    "service-governance": {
+      "dst_sha": "d48c376f6461ddfb6274979e9ca33ef9bdbc73c7",
+      "src_sha": "d48c376f6461ddfb6274979e9ca33ef9bdbc73c7"
+    },
+    "skill-router": {
+      "dst_sha": "f4270939e00d47a9a38a7aedd911bec95eef5f99",
+      "src_sha": "f4270939e00d47a9a38a7aedd911bec95eef5f99"
+    }
+  },
   "github/farfarfun-skills::gitee/farfarfun-skills": {
     ".github": {
       "dst_sha": "7dbed8abab3d8782dbbc3614a879e205d89d0ad3",
@@ -161,8 +283,8 @@
       "src_sha": "e74a11ccdb38b98d15c9f9545787c907dd15f0ab"
     },
     "action-daily": {
-      "dst_sha": "3a7c288b2052f62420034940f4e7bf83bccb0e43",
-      "src_sha": "3a7c288b2052f62420034940f4e7bf83bccb0e43"
+      "dst_sha": "9e6d1fbcd35e5907d8953f322466a9081eb3a317",
+      "src_sha": "9e6d1fbcd35e5907d8953f322466a9081eb3a317"
     },
     "addyosmani--agent-skills": {
       "dst_sha": "e997ac5b9a74eab332d5e9793bb38a38c8cfdd74",
@@ -173,8 +295,8 @@
       "src_sha": "d3cc4c620288c571a95efc898edc91f522acaa7f"
     },
     "anbeime--skill": {
-      "dst_sha": "973ee86790a6b0779b0027b0f440b599d4c5a6f7",
-      "src_sha": "973ee86790a6b0779b0027b0f440b599d4c5a6f7"
+      "dst_sha": "66deb0c76e0685de23a189d96daef8368dae376e",
+      "src_sha": "66deb0c76e0685de23a189d96daef8368dae376e"
     },
     "andrewyng--context-hub": {
       "dst_sha": "67dcbeb2eb42c808549f08397920ad58be7c2206",
@@ -255,8 +377,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "b5b128717d88392d05df96b87221c9ad1ecc0e73",
-      "src_sha": "b5b128717d88392d05df96b87221c9ad1ecc0e73"
+      "dst_sha": "955262adfbae6c5531539482352e217e06b8e247",
+      "src_sha": "955262adfbae6c5531539482352e217e06b8e247"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
