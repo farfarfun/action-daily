@@ -195,12 +195,12 @@
       "src_sha": "28b5f4e4806468e36a16a9ae003c1c051b79862a"
     },
     "funread": {
-      "dst_sha": "912311e3cbc570d81c24ea7959c66365763c03cc",
-      "src_sha": "912311e3cbc570d81c24ea7959c66365763c03cc"
+      "dst_sha": "745763d00af8dff34690e112886e2adf716471d5",
+      "src_sha": "745763d00af8dff34690e112886e2adf716471d5"
     },
     "funread-api": {
-      "dst_sha": "e07dbdc36691b02502b4459712b709b32a01c414",
-      "src_sha": "e07dbdc36691b02502b4459712b709b32a01c414"
+      "dst_sha": "7a3736f9e89887e6737f820421f4a639d8165f75",
+      "src_sha": "7a3736f9e89887e6737f820421f4a639d8165f75"
     },
     "funread-app": {
       "dst_sha": "6fe52a01045e99bdd7c262b4d502e216c05a8a8b",
@@ -215,12 +215,12 @@
       "src_sha": "72b7e95c2c61166c6d3dc01b8b46eb9ce7c82fa7"
     },
     "funread-dev": {
-      "dst_sha": "96a25cef5d69f816b52cc009f18ce8f6e11ab34f",
-      "src_sha": "96a25cef5d69f816b52cc009f18ce8f6e11ab34f"
+      "dst_sha": "5f199c5e6afaf021bd5d77b12138c0d8f7f922b2",
+      "src_sha": "5f199c5e6afaf021bd5d77b12138c0d8f7f922b2"
     },
     "funread-web": {
-      "dst_sha": "af7423c6af66d86fc1806725115ad189762e547c",
-      "src_sha": "af7423c6af66d86fc1806725115ad189762e547c"
+      "dst_sha": "adad7262ade0719c94ad90a4591976942e763ef1",
+      "src_sha": "adad7262ade0719c94ad90a4591976942e763ef1"
     },
     "legado": {
       "dst_sha": "da17bb2bed44f30b12a524c2457e32a20b16fa41",
@@ -263,8 +263,8 @@
       "src_sha": "7dbed8abab3d8782dbbc3614a879e205d89d0ad3"
     },
     "Agents365-ai--drawio-skill": {
-      "dst_sha": "1aee7e2e5015bc222074251daa617a20cdbe00c4",
-      "src_sha": "1aee7e2e5015bc222074251daa617a20cdbe00c4"
+      "dst_sha": "9c7ea4ad14b3b117d5fe85bc33d2e1eafe956042",
+      "src_sha": "9c7ea4ad14b3b117d5fe85bc33d2e1eafe956042"
     },
     "ComposioHQ--awesome-claude-skills": {
       "dst_sha": "be2a406907dbc61b73e6827ded415c96139d13a2",
@@ -279,8 +279,8 @@
       "src_sha": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c"
     },
     "JuliusBrussee--caveman": {
-      "dst_sha": "e74a11ccdb38b98d15c9f9545787c907dd15f0ab",
-      "src_sha": "e74a11ccdb38b98d15c9f9545787c907dd15f0ab"
+      "dst_sha": "a8c62ab1661162dab985d7a0473a1d0ee122624c",
+      "src_sha": "a8c62ab1661162dab985d7a0473a1d0ee122624c"
     },
     "action-daily": {
       "dst_sha": "9e6d1fbcd35e5907d8953f322466a9081eb3a317",
@@ -331,24 +331,24 @@
       "src_sha": "620163eedb3529d9cd23a3994ed8d287d06f760d"
     },
     "ibelick--ui-skills": {
-      "dst_sha": "49289efa4ce27c3c174f9c90731c6ce4013830eb",
-      "src_sha": "49289efa4ce27c3c174f9c90731c6ce4013830eb"
+      "dst_sha": "8185e64690b8f5e4e7a18df600ea2e67cf3a7128",
+      "src_sha": "8185e64690b8f5e4e7a18df600ea2e67cf3a7128"
     },
     "jakubkrehel--skills": {
       "dst_sha": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578",
       "src_sha": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578"
     },
     "mattpocock--skills": {
-      "dst_sha": "bbadaa631c37af594e5a05c9cefacd9956136b18",
-      "src_sha": "bbadaa631c37af594e5a05c9cefacd9956136b18"
+      "dst_sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777",
+      "src_sha": "255351f0a1d3a3a1b6fcf87200c1110f5e8c5777"
     },
     "paperclipai--paperclip": {
       "dst_sha": "629281b1e8a4bae014d682a99aa6cd790508414d",
       "src_sha": "629281b1e8a4bae014d682a99aa6cd790508414d"
     },
     "tt-a1i--archify": {
-      "dst_sha": "b42e7d7fd769f47159b5894609b25201b4ce6064",
-      "src_sha": "b42e7d7fd769f47159b5894609b25201b4ce6064"
+      "dst_sha": "fe63737a0e06dc59db4d4e0f11e44bd4c0ff6ffd",
+      "src_sha": "fe63737a0e06dc59db4d4e0f11e44bd4c0ff6ffd"
     },
     "vercel-labs--agent-skills": {
       "dst_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
@@ -467,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "9b0a75f0490869121034d61f60ef1b7227e6f38c",
-      "src_sha": "9b0a75f0490869121034d61f60ef1b7227e6f38c"
+      "dst_sha": "a727db64acb86582250b018a8c5c8954becd5e08",
+      "src_sha": "a727db64acb86582250b018a8c5c8954becd5e08"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -635,8 +635,8 @@
       "src_sha": "dd8fdfef67c5b829ae5a5b07c9d4ab439b3e5ffe"
     },
     "fundeploy": {
-      "dst_sha": "b399d22da88c4b36a1d32f2615ebfef4835bcf4a",
-      "src_sha": "b399d22da88c4b36a1d32f2615ebfef4835bcf4a"
+      "dst_sha": "a8b2c6d17b8881d4fa24031a0a43bdd0e0f9e7f4",
+      "src_sha": "a8b2c6d17b8881d4fa24031a0a43bdd0e0f9e7f4"
     },
     "fundev-api": {
       "dst_sha": "b6420b6c790e7d401531ca94bf6482370d4919e5",
@@ -1075,8 +1075,8 @@
       "src_sha": "b1f483211ec545f5eab382ec01e16a6f8d3f6053"
     },
     "packages": {
-      "dst_sha": "c9d6eb456e5560f7d6ca2c3ef8e44366662f920b",
-      "src_sha": "c9d6eb456e5560f7d6ca2c3ef8e44366662f920b"
+      "dst_sha": "e3fccc3c1215f8e9e13dca5867400555abb10531",
+      "src_sha": "e3fccc3c1215f8e9e13dca5867400555abb10531"
     },
     "paper-agent": {
       "dst_sha": "33d60a6175104ad6a2e762e96c0c9931b92c9c80",
