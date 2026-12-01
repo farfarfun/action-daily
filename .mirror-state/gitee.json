@@ -195,32 +195,32 @@
       "src_sha": "28b5f4e4806468e36a16a9ae003c1c051b79862a"
     },
     "funread": {
-      "dst_sha": "a065db6ac9dda4d49e7012194fe827c8c8e4237a",
-      "src_sha": "a065db6ac9dda4d49e7012194fe827c8c8e4237a"
+      "dst_sha": "79fbcdcfed04ee3709a3ff74c7f68fb367fd8695",
+      "src_sha": "79fbcdcfed04ee3709a3ff74c7f68fb367fd8695"
     },
     "funread-api": {
-      "dst_sha": "7c590fb7607d5ee75e77884bfa129b40a863a730",
-      "src_sha": "7c590fb7607d5ee75e77884bfa129b40a863a730"
+      "dst_sha": "66469cccbd50d5313e9c4bd05e7814199811268a",
+      "src_sha": "66469cccbd50d5313e9c4bd05e7814199811268a"
     },
     "funread-app": {
       "dst_sha": "6fe52a01045e99bdd7c262b4d502e216c05a8a8b",
       "src_sha": "6fe52a01045e99bdd7c262b4d502e216c05a8a8b"
     },
     "funread-cache": {
-      "dst_sha": "90077c921e3c41b0bc03e91d85b614563f69db28",
-      "src_sha": "90077c921e3c41b0bc03e91d85b614563f69db28"
+      "dst_sha": "32ffe6b49d1b33eb1935e03d008f3b4b9ccfe55d",
+      "src_sha": "32ffe6b49d1b33eb1935e03d008f3b4b9ccfe55d"
     },
     "funread-client": {
       "dst_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074",
       "src_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074"
     },
     "funread-dev": {
-      "dst_sha": "1bb156d5b1b0292073793be0439e40e210fd7d70",
-      "src_sha": "1bb156d5b1b0292073793be0439e40e210fd7d70"
+      "dst_sha": "d5f215d43b016bd48f6a358671837e9ca66db6c6",
+      "src_sha": "d5f215d43b016bd48f6a358671837e9ca66db6c6"
     },
     "funread-web": {
-      "dst_sha": "6d1786f71622bc81effcf1b62a538f427322a7a6",
-      "src_sha": "6d1786f71622bc81effcf1b62a538f427322a7a6"
+      "dst_sha": "9faa4beebeec6ea08da3ddb35751a7df9e6fe299",
+      "src_sha": "9faa4beebeec6ea08da3ddb35751a7df9e6fe299"
     },
     "legado": {
       "dst_sha": "da17bb2bed44f30b12a524c2457e32a20b16fa41",
@@ -467,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "b201edb9c56f6983d19c2fb64b0767b5fb946921",
-      "src_sha": "b201edb9c56f6983d19c2fb64b0767b5fb946921"
+      "dst_sha": "5e1fa54ec06966ac167e319c251ce9d628531acb",
+      "src_sha": "5e1fa54ec06966ac167e319c251ce9d628531acb"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -699,20 +699,20 @@
       "src_sha": "ada94a7f7d53ca02b67f1df421e3e34a79c8087b"
     },
     "funflix": {
-      "dst_sha": "9311c9a8884be026a533f42545a60ffaeaea7ecb",
-      "src_sha": "9311c9a8884be026a533f42545a60ffaeaea7ecb"
+      "dst_sha": "1ea5864a4f341af15e77c59395904773c522f276",
+      "src_sha": "1ea5864a4f341af15e77c59395904773c522f276"
     },
     "funflix-api": {
-      "dst_sha": "a5b395602e28c7b014a8e9d2de6f4a71ca9ddb53",
-      "src_sha": "a5b395602e28c7b014a8e9d2de6f4a71ca9ddb53"
+      "dst_sha": "f671965c30dc64f17afdfe918c21b8cc76faac58",
+      "src_sha": "f671965c30dc64f17afdfe918c21b8cc76faac58"
     },
     "funflix-dev": {
-      "dst_sha": "e98e328eec3f65a05647e087ada9925cbf5a12d2",
-      "src_sha": "e98e328eec3f65a05647e087ada9925cbf5a12d2"
+      "dst_sha": "0507a2bdba9dcf54ad072bf83b325c8e2844a41e",
+      "src_sha": "0507a2bdba9dcf54ad072bf83b325c8e2844a41e"
     },
     "funflix-web": {
-      "dst_sha": "43d49d3d14273bf2204a59cfface855eb75b2dff",
-      "src_sha": "43d49d3d14273bf2204a59cfface855eb75b2dff"
+      "dst_sha": "3fa3e2f06395b3b127e573db35a799e971e51ae0",
+      "src_sha": "3fa3e2f06395b3b127e573db35a799e971e51ae0"
     },
     "funfluid": {
       "dst_sha": "e0f23124304e97688d45e2912e9c0cc2cc23e782",
