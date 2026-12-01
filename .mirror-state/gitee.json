@@ -191,20 +191,20 @@
   },
   "github/farfarfun-read::gitee/farfarfun-read": {
     ".github": {
-      "dst_sha": "28b5f4e4806468e36a16a9ae003c1c051b79862a",
-      "src_sha": "28b5f4e4806468e36a16a9ae003c1c051b79862a"
+      "dst_sha": "563650f384595c49f4ffbd0c299d6746959b3fb2",
+      "src_sha": "563650f384595c49f4ffbd0c299d6746959b3fb2"
     },
     "funread": {
-      "dst_sha": "a065db6ac9dda4d49e7012194fe827c8c8e4237a",
-      "src_sha": "a065db6ac9dda4d49e7012194fe827c8c8e4237a"
+      "dst_sha": "86e4652a8a8278ff836164d2e55c3548a3dc0910",
+      "src_sha": "86e4652a8a8278ff836164d2e55c3548a3dc0910"
     },
     "funread-api": {
-      "dst_sha": "7c590fb7607d5ee75e77884bfa129b40a863a730",
-      "src_sha": "7c590fb7607d5ee75e77884bfa129b40a863a730"
+      "dst_sha": "85cb0bf0a8989c3dc04f006e4cbfe7c04b71f52d",
+      "src_sha": "85cb0bf0a8989c3dc04f006e4cbfe7c04b71f52d"
     },
     "funread-app": {
-      "dst_sha": "6fe52a01045e99bdd7c262b4d502e216c05a8a8b",
-      "src_sha": "6fe52a01045e99bdd7c262b4d502e216c05a8a8b"
+      "dst_sha": "eb71e4859a062b498b401bac3d4129676bde2a8b",
+      "src_sha": "eb71e4859a062b498b401bac3d4129676bde2a8b"
     },
     "funread-cache": {
       "dst_sha": "90077c921e3c41b0bc03e91d85b614563f69db28",
@@ -215,12 +215,12 @@
       "src_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074"
     },
     "funread-dev": {
-      "dst_sha": "1bb156d5b1b0292073793be0439e40e210fd7d70",
-      "src_sha": "1bb156d5b1b0292073793be0439e40e210fd7d70"
+      "dst_sha": "89acf2c8dfc535c6ac76a6b3e156a3c787d63c27",
+      "src_sha": "89acf2c8dfc535c6ac76a6b3e156a3c787d63c27"
     },
     "funread-web": {
-      "dst_sha": "6d1786f71622bc81effcf1b62a538f427322a7a6",
-      "src_sha": "6d1786f71622bc81effcf1b62a538f427322a7a6"
+      "dst_sha": "0a5634eee162dc275c1e2ac9ebabddc227f2c64b",
+      "src_sha": "0a5634eee162dc275c1e2ac9ebabddc227f2c64b"
     },
     "legado": {
       "dst_sha": "da17bb2bed44f30b12a524c2457e32a20b16fa41",
@@ -467,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "b201edb9c56f6983d19c2fb64b0767b5fb946921",
-      "src_sha": "b201edb9c56f6983d19c2fb64b0767b5fb946921"
+      "dst_sha": "5e1fa54ec06966ac167e319c251ce9d628531acb",
+      "src_sha": "5e1fa54ec06966ac167e319c251ce9d628531acb"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
