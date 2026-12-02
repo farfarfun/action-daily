@@ -191,8 +191,8 @@
   },
   "github/farfarfun-read::gitee/farfarfun-read": {
     ".github": {
-      "dst_sha": "28b5f4e4806468e36a16a9ae003c1c051b79862a",
-      "src_sha": "28b5f4e4806468e36a16a9ae003c1c051b79862a"
+      "dst_sha": "563650f384595c49f4ffbd0c299d6746959b3fb2",
+      "src_sha": "563650f384595c49f4ffbd0c299d6746959b3fb2"
     },
     "funread": {
       "dst_sha": "79fbcdcfed04ee3709a3ff74c7f68fb367fd8695",
@@ -203,12 +203,12 @@
       "src_sha": "66469cccbd50d5313e9c4bd05e7814199811268a"
     },
     "funread-app": {
-      "dst_sha": "6fe52a01045e99bdd7c262b4d502e216c05a8a8b",
-      "src_sha": "6fe52a01045e99bdd7c262b4d502e216c05a8a8b"
+      "dst_sha": "b8fb9c78fbeedaa0855d723240ddd56cf76756e2",
+      "src_sha": "b8fb9c78fbeedaa0855d723240ddd56cf76756e2"
     },
     "funread-cache": {
-      "dst_sha": "32ffe6b49d1b33eb1935e03d008f3b4b9ccfe55d",
-      "src_sha": "32ffe6b49d1b33eb1935e03d008f3b4b9ccfe55d"
+      "dst_sha": "f55f45c73a9db137681935ef4257794f85568f97",
+      "src_sha": "f55f45c73a9db137681935ef4257794f85568f97"
     },
     "funread-client": {
       "dst_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074",
@@ -467,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "5e1fa54ec06966ac167e319c251ce9d628531acb",
-      "src_sha": "5e1fa54ec06966ac167e319c251ce9d628531acb"
+      "dst_sha": "92e59024788c87ca0ad638c1da6a7601020f61c0",
+      "src_sha": "92e59024788c87ca0ad638c1da6a7601020f61c0"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
