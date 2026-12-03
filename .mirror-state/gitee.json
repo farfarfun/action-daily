@@ -207,8 +207,8 @@
       "src_sha": "b8fb9c78fbeedaa0855d723240ddd56cf76756e2"
     },
     "funread-cache": {
-      "dst_sha": "f55f45c73a9db137681935ef4257794f85568f97",
-      "src_sha": "f55f45c73a9db137681935ef4257794f85568f97"
+      "dst_sha": "d13359cc1bdad6fc3b2b779c41ea2a9c527447f5",
+      "src_sha": "d13359cc1bdad6fc3b2b779c41ea2a9c527447f5"
     },
     "funread-client": {
       "dst_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074",
@@ -467,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "92e59024788c87ca0ad638c1da6a7601020f61c0",
-      "src_sha": "92e59024788c87ca0ad638c1da6a7601020f61c0"
+      "dst_sha": "cefd5d2173a925c7396f84ace173e7b77bad432c",
+      "src_sha": "cefd5d2173a925c7396f84ace173e7b77bad432c"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -847,8 +847,8 @@
       "src_sha": "dd05bad82f120bca5c0c98cef2e8b3d76f2126ea"
     },
     "funmirror": {
-      "dst_sha": "3c91ecb22cbb6ea21f30621c1bbb72c0165afc95",
-      "src_sha": "3c91ecb22cbb6ea21f30621c1bbb72c0165afc95"
+      "dst_sha": "5bf70868cfafddeb5d191bf7ee973044dc7e7cdf",
+      "src_sha": "5bf70868cfafddeb5d191bf7ee973044dc7e7cdf"
     },
     "funmodel": {
       "dst_sha": "202eaa6a7ba0b75b1344c392e924a61fa34bea0e",
@@ -991,8 +991,8 @@
       "src_sha": "b62338154821c33e7c2996f92e5ecc627dd44bd5"
     },
     "funspk": {
-      "dst_sha": "d86787cb94066f42d0e5c4cca634f769c6908fdc",
-      "src_sha": "d86787cb94066f42d0e5c4cca634f769c6908fdc"
+      "dst_sha": "9ebf2577ee662adbccd46110131e47ee01833ea5",
+      "src_sha": "9ebf2577ee662adbccd46110131e47ee01833ea5"
     },
     "funstock": {
       "dst_sha": "214232872a2a32db185a3308563686d10df2e25a",
@@ -1079,8 +1079,8 @@
       "src_sha": "b1f483211ec545f5eab382ec01e16a6f8d3f6053"
     },
     "packages": {
-      "dst_sha": "9cfdaa6f4bd3fe6cd9847c075d71d063e5ec378c",
-      "src_sha": "9cfdaa6f4bd3fe6cd9847c075d71d063e5ec378c"
+      "dst_sha": "8a505fa96fe07dd45b19b168a31548a2da9acaf2",
+      "src_sha": "8a505fa96fe07dd45b19b168a31548a2da9acaf2"
     },
     "paper-agent": {
       "dst_sha": "33d60a6175104ad6a2e762e96c0c9931b92c9c80",
