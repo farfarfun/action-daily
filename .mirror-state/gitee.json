@@ -303,8 +303,8 @@
       "src_sha": "67dcbeb2eb42c808549f08397920ad58be7c2206"
     },
     "anthropics--skills": {
-      "dst_sha": "6e83444ffacecd38b93d1be8381967de84a427f6",
-      "src_sha": "6e83444ffacecd38b93d1be8381967de84a427f6"
+      "dst_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
+      "src_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
     },
     "dietrichgebert--ponytail": {
       "dst_sha": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
@@ -327,8 +327,8 @@
       "src_sha": "d48c376f6461ddfb6274979e9ca33ef9bdbc73c7"
     },
     "heydamir--unslop": {
-      "dst_sha": "620163eedb3529d9cd23a3994ed8d287d06f760d",
-      "src_sha": "620163eedb3529d9cd23a3994ed8d287d06f760d"
+      "dst_sha": "8091f22aaf303843caf45528541f746b4767e3de",
+      "src_sha": "8091f22aaf303843caf45528541f746b4767e3de"
     },
     "ibelick--ui-skills": {
       "dst_sha": "c8a75acc95d1426a59a135e4bf4a4ef58af1b723",
@@ -339,12 +339,12 @@
       "src_sha": "672ae44ace6aaed65b86cbb1e2fd6fbea0e79578"
     },
     "mattpocock--skills": {
-      "dst_sha": "5da0a4333732cf4228a9a8cdb3559d0032ae96ef",
-      "src_sha": "5da0a4333732cf4228a9a8cdb3559d0032ae96ef"
+      "dst_sha": "72188b29f453b07d5759c56e303e1542cb1cea92",
+      "src_sha": "72188b29f453b07d5759c56e303e1542cb1cea92"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "e2e22650854904c45aab5bdac780c347d5a09eb0",
-      "src_sha": "e2e22650854904c45aab5bdac780c347d5a09eb0"
+      "dst_sha": "f0d4f6c3eb2e931f2f7a3e8b426f964aeb54aeee",
+      "src_sha": "f0d4f6c3eb2e931f2f7a3e8b426f964aeb54aeee"
     },
     "tt-a1i--archify": {
       "dst_sha": "fe63737a0e06dc59db4d4e0f11e44bd4c0ff6ffd",
@@ -467,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "4c9b306441723fe47db9ae5c3ab3dc7a9b1de97c",
-      "src_sha": "4c9b306441723fe47db9ae5c3ab3dc7a9b1de97c"
+      "dst_sha": "21aee4daa25619bbbcdf2f7b260b716f9301c05e",
+      "src_sha": "21aee4daa25619bbbcdf2f7b260b716f9301c05e"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
