@@ -207,8 +207,8 @@
       "src_sha": "b8fb9c78fbeedaa0855d723240ddd56cf76756e2"
     },
     "funread-cache": {
-      "dst_sha": "d13359cc1bdad6fc3b2b779c41ea2a9c527447f5",
-      "src_sha": "d13359cc1bdad6fc3b2b779c41ea2a9c527447f5"
+      "dst_sha": "e3f4657152f126f5492970d06dec651479dd626b",
+      "src_sha": "e3f4657152f126f5492970d06dec651479dd626b"
     },
     "funread-client": {
       "dst_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074",
@@ -467,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "cefd5d2173a925c7396f84ace173e7b77bad432c",
-      "src_sha": "cefd5d2173a925c7396f84ace173e7b77bad432c"
+      "dst_sha": "c6fc532f61b8e81d62da6fbd9a2cec3ffbbc2aa4",
+      "src_sha": "c6fc532f61b8e81d62da6fbd9a2cec3ffbbc2aa4"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -1079,8 +1079,8 @@
       "src_sha": "b1f483211ec545f5eab382ec01e16a6f8d3f6053"
     },
     "packages": {
-      "dst_sha": "8a505fa96fe07dd45b19b168a31548a2da9acaf2",
-      "src_sha": "8a505fa96fe07dd45b19b168a31548a2da9acaf2"
+      "dst_sha": "41c74bfe34a852a2031a74e4a49361e6dc65e6fc",
+      "src_sha": "41c74bfe34a852a2031a74e4a49361e6dc65e6fc"
     },
     "paper-agent": {
       "dst_sha": "33d60a6175104ad6a2e762e96c0c9931b92c9c80",
