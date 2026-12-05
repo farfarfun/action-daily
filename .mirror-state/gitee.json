@@ -207,8 +207,8 @@
       "src_sha": "b8fb9c78fbeedaa0855d723240ddd56cf76756e2"
     },
     "funread-cache": {
-      "dst_sha": "8a2278bd71981b73b7fbccd7e81ae40528e42273",
-      "src_sha": "8a2278bd71981b73b7fbccd7e81ae40528e42273"
+      "dst_sha": "ae3502803161ddb9e84618a6015bbc77f998f553",
+      "src_sha": "ae3502803161ddb9e84618a6015bbc77f998f553"
     },
     "funread-client": {
       "dst_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074",
@@ -467,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "21aee4daa25619bbbcdf2f7b260b716f9301c05e",
-      "src_sha": "21aee4daa25619bbbcdf2f7b260b716f9301c05e"
+      "dst_sha": "fea4df59f1dad88a57d58b3f45e7b174936840d5",
+      "src_sha": "fea4df59f1dad88a57d58b3f45e7b174936840d5"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
