@@ -215,8 +215,8 @@
       "src_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074"
     },
     "funread-dev": {
-      "dst_sha": "d5f215d43b016bd48f6a358671837e9ca66db6c6",
-      "src_sha": "d5f215d43b016bd48f6a358671837e9ca66db6c6"
+      "dst_sha": "aca5ea1d2dab48cc682775266b600c5fecc73b45",
+      "src_sha": "aca5ea1d2dab48cc682775266b600c5fecc73b45"
     },
     "funread-web": {
       "dst_sha": "9faa4beebeec6ea08da3ddb35751a7df9e6fe299",
@@ -467,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "f41deaa4011e68da6c11f753668c5e8cc8d8b44c",
-      "src_sha": "f41deaa4011e68da6c11f753668c5e8cc8d8b44c"
+      "dst_sha": "75e08f552557199cfdf04111a7460dada20c3c6a",
+      "src_sha": "75e08f552557199cfdf04111a7460dada20c3c6a"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -749,6 +749,10 @@
     "funhub": {
       "dst_sha": "1720e5ae158be95fe479e92973f04502e1b013af",
       "src_sha": "1720e5ae158be95fe479e92973f04502e1b013af"
+    },
+    "funid": {
+      "dst_sha": "4c268ba13e0851b9861a6345d51c197392f3676f",
+      "src_sha": "4c268ba13e0851b9861a6345d51c197392f3676f"
     },
     "funimage": {
       "dst_sha": "52fcbc5aad3eeeb06aab365e3771383145030ad5",
