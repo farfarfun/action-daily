@@ -467,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "b933755e925e65a028a51d81073544ff04a4a395",
-      "src_sha": "b933755e925e65a028a51d81073544ff04a4a395"
+      "dst_sha": "f41deaa4011e68da6c11f753668c5e8cc8d8b44c",
+      "src_sha": "f41deaa4011e68da6c11f753668c5e8cc8d8b44c"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -559,8 +559,8 @@
       "src_sha": "f3bc72568ed98706546f4789a928be64cf241b80"
     },
     "funbuild": {
-      "dst_sha": "7ab345fa54de25beee220c69ef4606b9380969f9",
-      "src_sha": "7ab345fa54de25beee220c69ef4606b9380969f9"
+      "dst_sha": "c6517b57d00aeebae3b0b4d81f897ef45199950e",
+      "src_sha": "c6517b57d00aeebae3b0b4d81f897ef45199950e"
     },
     "funchallenge": {
       "dst_sha": "f2dea044a667af8124578aeeb77bc779fe5773f7",
