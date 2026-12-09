@@ -295,8 +295,8 @@
       "src_sha": "40b19f35dbeb989f87fae219f700cbc7af635a61"
     },
     "anbeime--skill": {
-      "dst_sha": "90b687b80f32b7fcbbf1634bb65576d17cd3e3d4",
-      "src_sha": "90b687b80f32b7fcbbf1634bb65576d17cd3e3d4"
+      "dst_sha": "90d826ea6ccaad54d28a9956f47550753df21943",
+      "src_sha": "90d826ea6ccaad54d28a9956f47550753df21943"
     },
     "andrewyng--context-hub": {
       "dst_sha": "67dcbeb2eb42c808549f08397920ad58be7c2206",
@@ -335,32 +335,32 @@
       "src_sha": "fa01926c1c665942e43f571f7ec51a04b468b9a8"
     },
     "jakubkrehel--skills": {
-      "dst_sha": "6d2a28b2c2fe56c853c4c5be6eebaac669a1e663",
-      "src_sha": "6d2a28b2c2fe56c853c4c5be6eebaac669a1e663"
+      "dst_sha": "185cb53a3035d48212cb9b553770400c89e249f3",
+      "src_sha": "185cb53a3035d48212cb9b553770400c89e249f3"
     },
     "mattpocock--skills": {
       "dst_sha": "9169c92c5e536f285f006f878095963b4afc675e",
       "src_sha": "9169c92c5e536f285f006f878095963b4afc675e"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "068fae1235fea8d3b273fef386561f1e08e38d5c",
-      "src_sha": "068fae1235fea8d3b273fef386561f1e08e38d5c"
+      "dst_sha": "8b4fd79e649faab829182cf7a3491ac014102e06",
+      "src_sha": "8b4fd79e649faab829182cf7a3491ac014102e06"
     },
     "tt-a1i--archify": {
-      "dst_sha": "6aeebd3978c23270b33016d14f48c72a313a2f04",
-      "src_sha": "6aeebd3978c23270b33016d14f48c72a313a2f04"
+      "dst_sha": "9366ffea9ec3abcd0db4b807a322944a8ebc1d2f",
+      "src_sha": "9366ffea9ec3abcd0db4b807a322944a8ebc1d2f"
     },
     "vercel-labs--agent-skills": {
       "dst_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
       "src_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
     },
     "vercel-labs--skills": {
-      "dst_sha": "fc1cc73bceaeba2ffa1d1d8f8a0096663f504c6b",
-      "src_sha": "fc1cc73bceaeba2ffa1d1d8f8a0096663f504c6b"
+      "dst_sha": "88b6f18e4e2334e6c28bd556a1e3ea1f3f89e23e",
+      "src_sha": "88b6f18e4e2334e6c28bd556a1e3ea1f3f89e23e"
     },
     "wshobson--agents": {
-      "dst_sha": "9d52e668604840a521880eca430e4a6f1cf7b0e3",
-      "src_sha": "9d52e668604840a521880eca430e4a6f1cf7b0e3"
+      "dst_sha": "31c8c6b062bfdd68486c5af0792d050ea0157213",
+      "src_sha": "31c8c6b062bfdd68486c5af0792d050ea0157213"
     },
     "yizhiyanhua-ai--fireworks-tech-graph": {
       "dst_sha": "8a6972ba36959aaf3e7d6803fe6fb560f86aa823",
@@ -467,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "99daa0179f77bc87bff3223e71d43f514d822ec9",
-      "src_sha": "99daa0179f77bc87bff3223e71d43f514d822ec9"
+      "dst_sha": "e002f973b1e9876267af1027d4d8451e771b1278",
+      "src_sha": "e002f973b1e9876267af1027d4d8451e771b1278"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
