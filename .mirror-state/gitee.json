@@ -195,32 +195,32 @@
       "src_sha": "563650f384595c49f4ffbd0c299d6746959b3fb2"
     },
     "funread": {
-      "dst_sha": "79fbcdcfed04ee3709a3ff74c7f68fb367fd8695",
-      "src_sha": "79fbcdcfed04ee3709a3ff74c7f68fb367fd8695"
+      "dst_sha": "1fffd10a169c191a9433be9f7c807207f6fc9e36",
+      "src_sha": "1fffd10a169c191a9433be9f7c807207f6fc9e36"
     },
     "funread-api": {
-      "dst_sha": "07f3c72abb6519a1a8a66b31f1f4abf668b57041",
-      "src_sha": "07f3c72abb6519a1a8a66b31f1f4abf668b57041"
+      "dst_sha": "750c5869058c832e5d299c2e0421c7cf4812f077",
+      "src_sha": "750c5869058c832e5d299c2e0421c7cf4812f077"
     },
     "funread-app": {
       "dst_sha": "2c7cffdb9b13eb72d2b86d6cf8dc6adfc5c13e2c",
       "src_sha": "2c7cffdb9b13eb72d2b86d6cf8dc6adfc5c13e2c"
     },
     "funread-cache": {
-      "dst_sha": "4b55e51a9cbc37c9079f53c1b83a774d97c462a1",
-      "src_sha": "4b55e51a9cbc37c9079f53c1b83a774d97c462a1"
+      "dst_sha": "2d1ff39cde6a9f7a3347c80b74d72a46425176b4",
+      "src_sha": "2d1ff39cde6a9f7a3347c80b74d72a46425176b4"
     },
     "funread-client": {
       "dst_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074",
       "src_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074"
     },
     "funread-dev": {
-      "dst_sha": "683d0d7108edc7c56f261d84d56a10d42019c515",
-      "src_sha": "683d0d7108edc7c56f261d84d56a10d42019c515"
+      "dst_sha": "7ce4361d03039fa967cd94b199732c0e38ec4eb5",
+      "src_sha": "7ce4361d03039fa967cd94b199732c0e38ec4eb5"
     },
     "funread-web": {
-      "dst_sha": "82f4180eab49f3af1027ac67b502639e49d78ba1",
-      "src_sha": "82f4180eab49f3af1027ac67b502639e49d78ba1"
+      "dst_sha": "62879634f5e07646ea166bc62735177a4380bf44",
+      "src_sha": "62879634f5e07646ea166bc62735177a4380bf44"
     },
     "legado": {
       "dst_sha": "da17bb2bed44f30b12a524c2457e32a20b16fa41",
@@ -271,8 +271,8 @@
       "src_sha": "be2a406907dbc61b73e6827ded415c96139d13a2"
     },
     "ConardLi--garden-skills": {
-      "dst_sha": "f2d7adeaf53dcce3d0eb19cbffe8c04f4c636c2a",
-      "src_sha": "f2d7adeaf53dcce3d0eb19cbffe8c04f4c636c2a"
+      "dst_sha": "9830193567905aa7102716c6b38c0702949c974d",
+      "src_sha": "9830193567905aa7102716c6b38c0702949c974d"
     },
     "JimLiu--baoyu-skills": {
       "dst_sha": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
@@ -339,24 +339,24 @@
       "src_sha": "185cb53a3035d48212cb9b553770400c89e249f3"
     },
     "mattpocock--skills": {
-      "dst_sha": "9169c92c5e536f285f006f878095963b4afc675e",
-      "src_sha": "9169c92c5e536f285f006f878095963b4afc675e"
+      "dst_sha": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
+      "src_sha": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "8b4fd79e649faab829182cf7a3491ac014102e06",
-      "src_sha": "8b4fd79e649faab829182cf7a3491ac014102e06"
+      "dst_sha": "bc9023150a6940381428d64c13b34c50a07822ec",
+      "src_sha": "bc9023150a6940381428d64c13b34c50a07822ec"
     },
     "tt-a1i--archify": {
-      "dst_sha": "9366ffea9ec3abcd0db4b807a322944a8ebc1d2f",
-      "src_sha": "9366ffea9ec3abcd0db4b807a322944a8ebc1d2f"
+      "dst_sha": "ab5b2bc1db94ae3a49763f81b049f79a75f7298a",
+      "src_sha": "ab5b2bc1db94ae3a49763f81b049f79a75f7298a"
     },
     "vercel-labs--agent-skills": {
       "dst_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
       "src_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
     },
     "vercel-labs--skills": {
-      "dst_sha": "88b6f18e4e2334e6c28bd556a1e3ea1f3f89e23e",
-      "src_sha": "88b6f18e4e2334e6c28bd556a1e3ea1f3f89e23e"
+      "dst_sha": "b8bd9835b665fc434c9ed54247a5f320a4208707",
+      "src_sha": "b8bd9835b665fc434c9ed54247a5f320a4208707"
     },
     "wshobson--agents": {
       "dst_sha": "31c8c6b062bfdd68486c5af0792d050ea0157213",
@@ -467,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "e002f973b1e9876267af1027d4d8451e771b1278",
-      "src_sha": "e002f973b1e9876267af1027d4d8451e771b1278"
+      "dst_sha": "341b498c3f9bc5e108c28ce63a4131745343272d",
+      "src_sha": "341b498c3f9bc5e108c28ce63a4131745343272d"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -635,8 +635,8 @@
       "src_sha": "dd8fdfef67c5b829ae5a5b07c9d4ab439b3e5ffe"
     },
     "fundeploy": {
-      "dst_sha": "a8edd0a2232232c74cdd3fd76fe507b28a1002a7",
-      "src_sha": "a8edd0a2232232c74cdd3fd76fe507b28a1002a7"
+      "dst_sha": "c29b18ea6956a78853ebfdfdf8196c4dcf22371f",
+      "src_sha": "c29b18ea6956a78853ebfdfdf8196c4dcf22371f"
     },
     "fundev-api": {
       "dst_sha": "b6420b6c790e7d401531ca94bf6482370d4919e5",
