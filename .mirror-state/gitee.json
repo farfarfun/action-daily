@@ -207,8 +207,8 @@
       "src_sha": "2c7cffdb9b13eb72d2b86d6cf8dc6adfc5c13e2c"
     },
     "funread-cache": {
-      "dst_sha": "2d1ff39cde6a9f7a3347c80b74d72a46425176b4",
-      "src_sha": "2d1ff39cde6a9f7a3347c80b74d72a46425176b4"
+      "dst_sha": "c18b7d140f859e5c6dde0699323db65f3c4fe5e6",
+      "src_sha": "c18b7d140f859e5c6dde0699323db65f3c4fe5e6"
     },
     "funread-client": {
       "dst_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074",
@@ -295,8 +295,8 @@
       "src_sha": "40b19f35dbeb989f87fae219f700cbc7af635a61"
     },
     "anbeime--skill": {
-      "dst_sha": "90d826ea6ccaad54d28a9956f47550753df21943",
-      "src_sha": "90d826ea6ccaad54d28a9956f47550753df21943"
+      "dst_sha": "2857c0ff4ef8af6a6cee8a122e88e62859f261b4",
+      "src_sha": "2857c0ff4ef8af6a6cee8a122e88e62859f261b4"
     },
     "andrewyng--context-hub": {
       "dst_sha": "67dcbeb2eb42c808549f08397920ad58be7c2206",
@@ -307,8 +307,8 @@
       "src_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
     },
     "dietrichgebert--ponytail": {
-      "dst_sha": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10",
-      "src_sha": "ebd8654c2c627f721eb8f9c0d1bd4090a29f9e10"
+      "dst_sha": "7820327f17ef3995a06f93d0dcf218245f5b350f",
+      "src_sha": "7820327f17ef3995a06f93d0dcf218245f5b350f"
     },
     "farfarfun-skill--lang-spec-hub": {
       "dst_sha": "3c63c0be07c2dcc4b992ab4c0efdd822bf394d27",
@@ -335,28 +335,28 @@
       "src_sha": "fa01926c1c665942e43f571f7ec51a04b468b9a8"
     },
     "jakubkrehel--skills": {
-      "dst_sha": "185cb53a3035d48212cb9b553770400c89e249f3",
-      "src_sha": "185cb53a3035d48212cb9b553770400c89e249f3"
+      "dst_sha": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
+      "src_sha": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4"
     },
     "mattpocock--skills": {
       "dst_sha": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd",
       "src_sha": "1fffdf0c54d934d4cde43044cdf7477ec5284dfd"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "bc9023150a6940381428d64c13b34c50a07822ec",
-      "src_sha": "bc9023150a6940381428d64c13b34c50a07822ec"
+      "dst_sha": "f95d4415a1a801522004cf0b4fd76f05fb1d1ea0",
+      "src_sha": "f95d4415a1a801522004cf0b4fd76f05fb1d1ea0"
     },
     "tt-a1i--archify": {
-      "dst_sha": "ab5b2bc1db94ae3a49763f81b049f79a75f7298a",
-      "src_sha": "ab5b2bc1db94ae3a49763f81b049f79a75f7298a"
+      "dst_sha": "528adc47b50aae0bc4bf04fe1e6c1c3c465b6e45",
+      "src_sha": "528adc47b50aae0bc4bf04fe1e6c1c3c465b6e45"
     },
     "vercel-labs--agent-skills": {
       "dst_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
       "src_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
     },
     "vercel-labs--skills": {
-      "dst_sha": "b8bd9835b665fc434c9ed54247a5f320a4208707",
-      "src_sha": "b8bd9835b665fc434c9ed54247a5f320a4208707"
+      "dst_sha": "ebe364037dc18771a385b331d7e7c835881bbaaa",
+      "src_sha": "ebe364037dc18771a385b331d7e7c835881bbaaa"
     },
     "wshobson--agents": {
       "dst_sha": "31c8c6b062bfdd68486c5af0792d050ea0157213",
@@ -467,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "341b498c3f9bc5e108c28ce63a4131745343272d",
-      "src_sha": "341b498c3f9bc5e108c28ce63a4131745343272d"
+      "dst_sha": "933a51fd50dec1eabcae0b8101a13a91e2a7a315",
+      "src_sha": "933a51fd50dec1eabcae0b8101a13a91e2a7a315"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
