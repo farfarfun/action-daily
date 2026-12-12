@@ -207,8 +207,8 @@
       "src_sha": "2c7cffdb9b13eb72d2b86d6cf8dc6adfc5c13e2c"
     },
     "funread-cache": {
-      "dst_sha": "c18b7d140f859e5c6dde0699323db65f3c4fe5e6",
-      "src_sha": "c18b7d140f859e5c6dde0699323db65f3c4fe5e6"
+      "dst_sha": "557fe672b86c4ee2580674f1afa64b1fa94d34d0",
+      "src_sha": "557fe672b86c4ee2580674f1afa64b1fa94d34d0"
     },
     "funread-client": {
       "dst_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074",
@@ -263,8 +263,8 @@
       "src_sha": "4107e422338fbba5474654641d666d1242b378ce"
     },
     "Agents365-ai--drawio-skill": {
-      "dst_sha": "c82f4270f76695f670d3f899089964daedcae15f",
-      "src_sha": "c82f4270f76695f670d3f899089964daedcae15f"
+      "dst_sha": "69013785844297f4604f77e2381026702688ea1c",
+      "src_sha": "69013785844297f4604f77e2381026702688ea1c"
     },
     "ComposioHQ--awesome-claude-skills": {
       "dst_sha": "be2a406907dbc61b73e6827ded415c96139d13a2",
@@ -295,8 +295,8 @@
       "src_sha": "40b19f35dbeb989f87fae219f700cbc7af635a61"
     },
     "anbeime--skill": {
-      "dst_sha": "2857c0ff4ef8af6a6cee8a122e88e62859f261b4",
-      "src_sha": "2857c0ff4ef8af6a6cee8a122e88e62859f261b4"
+      "dst_sha": "baceffe2e20fe5cd85c76cf60260488ee72e2bd7",
+      "src_sha": "baceffe2e20fe5cd85c76cf60260488ee72e2bd7"
     },
     "andrewyng--context-hub": {
       "dst_sha": "67dcbeb2eb42c808549f08397920ad58be7c2206",
@@ -307,8 +307,8 @@
       "src_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
     },
     "dietrichgebert--ponytail": {
-      "dst_sha": "c0e8ebd941cbf4f7ccfa01895a1f494ad0c0098c",
-      "src_sha": "c0e8ebd941cbf4f7ccfa01895a1f494ad0c0098c"
+      "dst_sha": "14f133a35df6c6e629faaec19135c0aa79d05665",
+      "src_sha": "14f133a35df6c6e629faaec19135c0aa79d05665"
     },
     "farfarfun-skill--lang-spec-hub": {
       "dst_sha": "3c63c0be07c2dcc4b992ab4c0efdd822bf394d27",
@@ -327,36 +327,36 @@
       "src_sha": "d48c376f6461ddfb6274979e9ca33ef9bdbc73c7"
     },
     "heydamir--unslop": {
-      "dst_sha": "3e8d27c9469ea62fd28fff3a03a9c76f47e3d174",
-      "src_sha": "3e8d27c9469ea62fd28fff3a03a9c76f47e3d174"
+      "dst_sha": "896748a3220f50b16070b065941d9abba9e9b4f3",
+      "src_sha": "896748a3220f50b16070b065941d9abba9e9b4f3"
     },
     "ibelick--ui-skills": {
-      "dst_sha": "fa01926c1c665942e43f571f7ec51a04b468b9a8",
-      "src_sha": "fa01926c1c665942e43f571f7ec51a04b468b9a8"
+      "dst_sha": "bbe29a27eeddca76ed1a5759e74b523aa7a4aedc",
+      "src_sha": "bbe29a27eeddca76ed1a5759e74b523aa7a4aedc"
     },
     "jakubkrehel--skills": {
       "dst_sha": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4",
       "src_sha": "db4bc36c5ad3689c880b638a9d97aefee2ce25d4"
     },
     "mattpocock--skills": {
-      "dst_sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e",
-      "src_sha": "de544d8daf3a6da0c6e55fee8b0c136bef0b1b8e"
+      "dst_sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da",
+      "src_sha": "26fa27ad68141638ee4bc87a99b37dbca79a13da"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "96938f43fe90331237216548a685c7a160f11ae5",
-      "src_sha": "96938f43fe90331237216548a685c7a160f11ae5"
+      "dst_sha": "00580c5b7a647578c2af062022418bb88d466f64",
+      "src_sha": "00580c5b7a647578c2af062022418bb88d466f64"
     },
     "tt-a1i--archify": {
       "dst_sha": "528adc47b50aae0bc4bf04fe1e6c1c3c465b6e45",
       "src_sha": "528adc47b50aae0bc4bf04fe1e6c1c3c465b6e45"
     },
     "vercel-labs--agent-skills": {
-      "dst_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb",
-      "src_sha": "5a37a6329fbad3666c3207392a6a7c0110e92efb"
+      "dst_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
+      "src_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
     },
     "vercel-labs--skills": {
-      "dst_sha": "2e23a462e251c5a93cb136196e6b01be07e3e748",
-      "src_sha": "2e23a462e251c5a93cb136196e6b01be07e3e748"
+      "dst_sha": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3",
+      "src_sha": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3"
     },
     "wshobson--agents": {
       "dst_sha": "31c8c6b062bfdd68486c5af0792d050ea0157213",
@@ -467,8 +467,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "5274f56308581bf56139dd0eacf8a4b18a35ab39",
-      "src_sha": "5274f56308581bf56139dd0eacf8a4b18a35ab39"
+      "dst_sha": "0628f6ff563a08e5e260d7a59a0590e07d50b287",
+      "src_sha": "0628f6ff563a08e5e260d7a59a0590e07d50b287"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
