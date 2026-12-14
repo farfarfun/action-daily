@@ -207,8 +207,8 @@
       "src_sha": "2c7cffdb9b13eb72d2b86d6cf8dc6adfc5c13e2c"
     },
     "funread-app-flutter": {
-      "dst_sha": "4372e913e288be18efdd7ab0817cb4ae923b3952",
-      "src_sha": "4372e913e288be18efdd7ab0817cb4ae923b3952"
+      "dst_sha": "a2b16221115ea725240b04011d2a062a7d504b15",
+      "src_sha": "a2b16221115ea725240b04011d2a062a7d504b15"
     },
     "funread-cache": {
       "dst_sha": "868a15a9aec74dbe57f592e33194459665aa382c",
@@ -275,8 +275,8 @@
       "src_sha": "be2a406907dbc61b73e6827ded415c96139d13a2"
     },
     "ConardLi--garden-skills": {
-      "dst_sha": "9830193567905aa7102716c6b38c0702949c974d",
-      "src_sha": "9830193567905aa7102716c6b38c0702949c974d"
+      "dst_sha": "bd5d426380cf7cded41104f271a819be55c6068b",
+      "src_sha": "bd5d426380cf7cded41104f271a819be55c6068b"
     },
     "JimLiu--baoyu-skills": {
       "dst_sha": "bf1ff076e25f8da4a339eb1c8cf03361fea5ea4c",
@@ -299,8 +299,8 @@
       "src_sha": "40b19f35dbeb989f87fae219f700cbc7af635a61"
     },
     "anbeime--skill": {
-      "dst_sha": "49f3ee455ab26d1e097787804a5f4dad23d97ca5",
-      "src_sha": "49f3ee455ab26d1e097787804a5f4dad23d97ca5"
+      "dst_sha": "733c2b4c3456889c16226a819fdf1187ed8aae55",
+      "src_sha": "733c2b4c3456889c16226a819fdf1187ed8aae55"
     },
     "andrewyng--context-hub": {
       "dst_sha": "67dcbeb2eb42c808549f08397920ad58be7c2206",
@@ -311,8 +311,8 @@
       "src_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
     },
     "dietrichgebert--ponytail": {
-      "dst_sha": "5cc61361772831d090f2f4c37129580d3be692ff",
-      "src_sha": "5cc61361772831d090f2f4c37129580d3be692ff"
+      "dst_sha": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
+      "src_sha": "c01848810e995f356b91dfcf5d1d24fa8c5dda67"
     },
     "farfarfun-skill--lang-spec-hub": {
       "dst_sha": "3c63c0be07c2dcc4b992ab4c0efdd822bf394d27",
@@ -343,12 +343,12 @@
       "src_sha": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2"
     },
     "mattpocock--skills": {
-      "dst_sha": "7dd7987c1ed67ba8703b93955830fc755546ec21",
-      "src_sha": "7dd7987c1ed67ba8703b93955830fc755546ec21"
+      "dst_sha": "665a2d04a818b88e57e5f535f958794134857c25",
+      "src_sha": "665a2d04a818b88e57e5f535f958794134857c25"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "084e95c1664b047b877751a54313a31ec4339046",
-      "src_sha": "084e95c1664b047b877751a54313a31ec4339046"
+      "dst_sha": "81224ab75d7e18ee465fd0d121d4c2007e0c7ca3",
+      "src_sha": "81224ab75d7e18ee465fd0d121d4c2007e0c7ca3"
     },
     "tt-a1i--archify": {
       "dst_sha": "528adc47b50aae0bc4bf04fe1e6c1c3c465b6e45",
@@ -359,12 +359,12 @@
       "src_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
     },
     "vercel-labs--skills": {
-      "dst_sha": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3",
-      "src_sha": "d6a9216cb6f70efaec9906aa923dd4a3d4b1f5a3"
+      "dst_sha": "5a6667828c196eb777dd1dc55189464b6f08a333",
+      "src_sha": "5a6667828c196eb777dd1dc55189464b6f08a333"
     },
     "wshobson--agents": {
-      "dst_sha": "36715e2bc3094d584612ec4cf91d290bfb526ac8",
-      "src_sha": "36715e2bc3094d584612ec4cf91d290bfb526ac8"
+      "dst_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
+      "src_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
     },
     "yizhiyanhua-ai--fireworks-tech-graph": {
       "dst_sha": "8a6972ba36959aaf3e7d6803fe6fb560f86aa823",
@@ -471,8 +471,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "47482a7a69ef546733a0440426551a7e92402653",
-      "src_sha": "47482a7a69ef546733a0440426551a7e92402653"
+      "dst_sha": "f0efe55f56c01720a781a3710333e56d4bd506ca",
+      "src_sha": "f0efe55f56c01720a781a3710333e56d4bd506ca"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -963,8 +963,8 @@
       "src_sha": "445ebe84c34d1ca13424ea8877211fca7547bbd2"
     },
     "funroute": {
-      "dst_sha": "dc0bf88f555f24981899e2eb58d3f732240f07da",
-      "src_sha": "dc0bf88f555f24981899e2eb58d3f732240f07da"
+      "dst_sha": "f9d2bc580f801dcaa5361352234327ba0de395ce",
+      "src_sha": "f9d2bc580f801dcaa5361352234327ba0de395ce"
     },
     "funrun": {
       "dst_sha": "f7d21d3babafb4dca0c512e80f86d459fe4c0e60",
