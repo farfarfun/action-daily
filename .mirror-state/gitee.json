@@ -207,8 +207,8 @@
       "src_sha": "2c7cffdb9b13eb72d2b86d6cf8dc6adfc5c13e2c"
     },
     "funread-app-flutter": {
-      "dst_sha": "dfa86cac0b1f63a2aa8b4540807e527675c14e87",
-      "src_sha": "dfa86cac0b1f63a2aa8b4540807e527675c14e87"
+      "dst_sha": "8073a7e77388c0e232a5bb6b0c58aa243b4b836d",
+      "src_sha": "8073a7e77388c0e232a5bb6b0c58aa243b4b836d"
     },
     "funread-cache": {
       "dst_sha": "224b05427662267c440c9eacbd2f2801e126f5f3",
@@ -471,8 +471,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "ed426ee85384d8a2f6b52c48d2e2fd0bc1a2d41e",
-      "src_sha": "ed426ee85384d8a2f6b52c48d2e2fd0bc1a2d41e"
+      "dst_sha": "47482a7a69ef546733a0440426551a7e92402653",
+      "src_sha": "47482a7a69ef546733a0440426551a7e92402653"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -963,8 +963,8 @@
       "src_sha": "445ebe84c34d1ca13424ea8877211fca7547bbd2"
     },
     "funroute": {
-      "dst_sha": "3bd6e64117aad750b31fd1f1afec8b1f1dd03804",
-      "src_sha": "3bd6e64117aad750b31fd1f1afec8b1f1dd03804"
+      "dst_sha": "666485d61d9d1a8cefde6a5f5c6b4a019c1d2131",
+      "src_sha": "666485d61d9d1a8cefde6a5f5c6b4a019c1d2131"
     },
     "funrun": {
       "dst_sha": "f7d21d3babafb4dca0c512e80f86d459fe4c0e60",
