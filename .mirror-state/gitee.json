@@ -471,8 +471,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "65b0257d09d56abfa5f45f80be984919928d5d0a",
-      "src_sha": "65b0257d09d56abfa5f45f80be984919928d5d0a"
+      "dst_sha": "12c731b79491ff2bae18f86010b8f38d3d72ba00",
+      "src_sha": "12c731b79491ff2bae18f86010b8f38d3d72ba00"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -963,8 +963,8 @@
       "src_sha": "445ebe84c34d1ca13424ea8877211fca7547bbd2"
     },
     "funroute": {
-      "dst_sha": "832ec1f0281ce40945dab86670ed011612adb764",
-      "src_sha": "832ec1f0281ce40945dab86670ed011612adb764"
+      "dst_sha": "d3c6e1b31d39030fde47efe189c341142cc9bd57",
+      "src_sha": "d3c6e1b31d39030fde47efe189c341142cc9bd57"
     },
     "funrun": {
       "dst_sha": "f7d21d3babafb4dca0c512e80f86d459fe4c0e60",
