@@ -471,8 +471,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "82ad99511e0be018076bfae4899bbac1de1991ea",
-      "src_sha": "82ad99511e0be018076bfae4899bbac1de1991ea"
+      "dst_sha": "75bf2bd771508d55d7152cbc66ecd7ebf5b40b11",
+      "src_sha": "75bf2bd771508d55d7152cbc66ecd7ebf5b40b11"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -575,16 +575,24 @@
       "src_sha": "57fb5b44064f9cddcca8b768644c92d17476b082"
     },
     "funclash": {
-      "dst_sha": "870982b5eb28baf6e7446b4b9cb1ac2d2b0cba5e",
-      "src_sha": "870982b5eb28baf6e7446b4b9cb1ac2d2b0cba5e"
+      "dst_sha": "119a034a4e62b7c4ad5ff428686b8d695def29a4",
+      "src_sha": "119a034a4e62b7c4ad5ff428686b8d695def29a4"
     },
     "funclash-agents": {
       "dst_sha": "459541931b20eb1d9756bc656d6f58925f882b96",
       "src_sha": "459541931b20eb1d9756bc656d6f58925f882b96"
     },
+    "funclash-api": {
+      "dst_sha": "a3acb45745ee88e41309631aa2a56068deb99591",
+      "src_sha": "a3acb45745ee88e41309631aa2a56068deb99591"
+    },
     "funclash-bak": {
       "dst_sha": "ab1864d540a5c54a0627fcb4f37a98f6c79caf19",
       "src_sha": "ab1864d540a5c54a0627fcb4f37a98f6c79caf19"
+    },
+    "funclash-cli": {
+      "dst_sha": "62acefff919f2386b2b1e63ae74808dd0f863bba",
+      "src_sha": "62acefff919f2386b2b1e63ae74808dd0f863bba"
     },
     "funclash-core": {
       "dst_sha": "fcaafd445e683a35aecf33aee06ae28b2f9a2d92",
@@ -595,8 +603,8 @@
       "src_sha": "549d7065049d4d5412097ef0eb391591ce894cfb"
     },
     "funclash-dev": {
-      "dst_sha": "077de5276856df0cad9c85ee2b96a413b41a6fe7",
-      "src_sha": "077de5276856df0cad9c85ee2b96a413b41a6fe7"
+      "dst_sha": "af445bf969ca3e3db60c9962b0ab4fea819f924e",
+      "src_sha": "af445bf969ca3e3db60c9962b0ab4fea819f924e"
     },
     "funcode": {
       "dst_sha": "50a13615ffaec355f371865a027d595c876def37",
