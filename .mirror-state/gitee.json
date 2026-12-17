@@ -471,8 +471,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "75bf2bd771508d55d7152cbc66ecd7ebf5b40b11",
-      "src_sha": "75bf2bd771508d55d7152cbc66ecd7ebf5b40b11"
+      "dst_sha": "bab2321bb0980fa48b128c0bfe192c8ceb94ea5b",
+      "src_sha": "bab2321bb0980fa48b128c0bfe192c8ceb94ea5b"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -575,24 +575,28 @@
       "src_sha": "57fb5b44064f9cddcca8b768644c92d17476b082"
     },
     "funclash": {
-      "dst_sha": "119a034a4e62b7c4ad5ff428686b8d695def29a4",
-      "src_sha": "119a034a4e62b7c4ad5ff428686b8d695def29a4"
+      "dst_sha": "cf32977a7af6d157bbd7c687e42decb7e9079e81",
+      "src_sha": "cf32977a7af6d157bbd7c687e42decb7e9079e81"
     },
     "funclash-agents": {
-      "dst_sha": "459541931b20eb1d9756bc656d6f58925f882b96",
-      "src_sha": "459541931b20eb1d9756bc656d6f58925f882b96"
+      "dst_sha": "b43dec2832e0863c3e06dd3220fa84ccb89ddd10",
+      "src_sha": "b43dec2832e0863c3e06dd3220fa84ccb89ddd10"
     },
     "funclash-api": {
-      "dst_sha": "a3acb45745ee88e41309631aa2a56068deb99591",
-      "src_sha": "a3acb45745ee88e41309631aa2a56068deb99591"
+      "dst_sha": "83446a50e8981f1eacda87fb7a64e2ab0afb042e",
+      "src_sha": "83446a50e8981f1eacda87fb7a64e2ab0afb042e"
     },
     "funclash-bak": {
       "dst_sha": "ab1864d540a5c54a0627fcb4f37a98f6c79caf19",
       "src_sha": "ab1864d540a5c54a0627fcb4f37a98f6c79caf19"
     },
     "funclash-cli": {
-      "dst_sha": "62acefff919f2386b2b1e63ae74808dd0f863bba",
-      "src_sha": "62acefff919f2386b2b1e63ae74808dd0f863bba"
+      "dst_sha": "a777a5fe0db2af697af1f9565fea04781c6c0323",
+      "src_sha": "a777a5fe0db2af697af1f9565fea04781c6c0323"
+    },
+    "funclash-client": {
+      "dst_sha": "cb565284324a72fb8cdad9eb979b315d6c0b9a38",
+      "src_sha": "cb565284324a72fb8cdad9eb979b315d6c0b9a38"
     },
     "funclash-core": {
       "dst_sha": "fcaafd445e683a35aecf33aee06ae28b2f9a2d92",
@@ -603,8 +607,8 @@
       "src_sha": "549d7065049d4d5412097ef0eb391591ce894cfb"
     },
     "funclash-dev": {
-      "dst_sha": "af445bf969ca3e3db60c9962b0ab4fea819f924e",
-      "src_sha": "af445bf969ca3e3db60c9962b0ab4fea819f924e"
+      "dst_sha": "7188cd4c8028839bf462069663f0724e5883f872",
+      "src_sha": "7188cd4c8028839bf462069663f0724e5883f872"
     },
     "funcode": {
       "dst_sha": "50a13615ffaec355f371865a027d595c876def37",
