@@ -24,58 +24,30 @@ jobs:
     env:
       GH_TOKEN: ${{ secrets.ACTION_GITHUB_TOKEN }}
     steps:
-      - name: Merge ready automation PRs
+      - name: Merge ready Gitee state PRs
         run: |
           set -euo pipefail
 
-          gh repo list farfarfun --limit 1000 --json nameWithOwner --jq '.[].nameWithOwner' |
-          while read -r repo; do
-            prs=$(gh pr list --repo "$repo" --state open --limit 100 \
-              --json number,headRefName,isDraft \
-              --jq '[.[] | select(.isDraft == false and (.headRefName | startswith("automation/")))] | sort_by(.number) | reverse | .[] | [.number, .headRefName] | @tsv' 2>/dev/null || true)
-            while IFS=$'\t' read -r pr branch; do
-              [[ -n "$pr" ]] || continue
+          repo=farfarfun/action-daily
+          prs=$(gh pr list --repo "$repo" --state open --limit 100 \
+            --json number,headRefName,isDraft \
+            --jq '.[] | select(.isDraft == false and (.headRefName | startswith("automation/gitee-state-"))) | .number')
+          while read -r pr; do
+            [[ -n "$pr" ]] || continue
 
-              details=
-              state=unknown
-              for _ in 1 2 3; do
-                details=$(gh api "repos/${repo}/pulls/${pr}") || break
-                state=$(jq -r '.mergeable_state' <<<"$details")
-                [[ "$state" != "unknown" ]] && break
-                sleep 2
-              done
-              [[ -n "${details:-}" ]] || continue
-              owner=$(jq -r '.head.repo.owner.login' <<<"$details")
-              sha=$(jq -r '.head.sha' <<<"$details")
-              [[ "$owner" == "farfarfun" ]] || continue
-              if [[ "$branch" == automation/gitee-state-* && "$state" != "clean" ]]; then
-                gh pr close "$pr" --repo "$repo" --delete-branch \
-                  --comment "该镜像状态快照已被后续 master 更新取代；下次同步会基于最新状态重新生成。"
-                continue
-              fi
-              if [[ "$state" == "behind" ]]; then
-                gh pr update-branch "$pr" --repo "$repo" || true
-                continue
-              fi
-              [[ "$state" == "clean" ]] || continue
+            details=$(gh api "repos/$repo/pulls/$pr") || continue
+            [[ "$(jq -r '.head.repo.full_name' <<<"$details")" == "$repo" ]] || continue
+            [[ "$(jq -r '.mergeable_state' <<<"$details")" == "clean" ]] || continue
+            sha=$(jq -r '.head.sha' <<<"$details")
+            files=$(gh api --paginate "repos/$repo/pulls/$pr/files" --jq '.[] | [.status, .filename] | @tsv') || continue
+            [[ "$files" == $'modified\t.mirror-state/gitee.json' ]] || continue
 
-              checks=$(gh api "repos/${repo}/commits/${sha}/check-runs") || continue
-              pending=$(jq '[.check_runs[] | select(.status != "completed")] | length' <<<"$checks")
-              failed=$(jq '[.check_runs[] | select(.status == "completed" and (.conclusion | IN("success", "neutral", "skipped") | not))] | length' <<<"$checks")
-              [[ "$pending" == 0 && "$failed" == 0 ]] || continue
+            checks=$(gh api --paginate "repos/$repo/commits/$sha/check-runs?per_page=100" \
+              --jq '.check_runs[] | select(.status != "completed" or (.conclusion | IN("success", "neutral", "skipped") | not)) | .id') || continue
+            [[ -z "$checks" ]] || continue
 
-              gh pr merge "$pr" --repo "$repo" --squash --delete-branch || continue
-
-              if [[ "$branch" =~ ^automation/codex-fix-([0-9]+)- ]]; then
-                issue="${BASH_REMATCH[1]}"
-                gh issue comment "$issue" --repo farfarfun/todo-list \
-                  --body "修复 PR ${repo}#${pr} 已合并。"
-                gh issue edit "$issue" --repo farfarfun/todo-list \
-                  --add-label fix-applied --remove-label fix-proposed
-                gh issue close "$issue" --repo farfarfun/todo-list
-              fi
-            done <<<"$prs"
-          done
+            gh pr merge "$pr" --repo "$repo" --squash --delete-branch --match-head-commit "$sha" || continue
+          done <<<"$prs"
 
       # 顺带捎一程。这个 job 每跑到一次，就是 GitHub 真的发给本仓库的一个时间片；
       # sync-gitee 自己一天只摇到四五次，而它维护的是一百多个仓库的 Gitee 镜像，
