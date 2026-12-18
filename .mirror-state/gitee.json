@@ -267,8 +267,8 @@
       "src_sha": "4107e422338fbba5474654641d666d1242b378ce"
     },
     "Agents365-ai--drawio-skill": {
-      "dst_sha": "29d31383a52a0b0093455e20690a77fb15d77bcb",
-      "src_sha": "29d31383a52a0b0093455e20690a77fb15d77bcb"
+      "dst_sha": "bb6b351ea78e1ec8d97590050b3cd31cf2718df4",
+      "src_sha": "bb6b351ea78e1ec8d97590050b3cd31cf2718df4"
     },
     "ComposioHQ--awesome-claude-skills": {
       "dst_sha": "be2a406907dbc61b73e6827ded415c96139d13a2",
@@ -331,8 +331,8 @@
       "src_sha": "d48c376f6461ddfb6274979e9ca33ef9bdbc73c7"
     },
     "heydamir--unslop": {
-      "dst_sha": "896748a3220f50b16070b065941d9abba9e9b4f3",
-      "src_sha": "896748a3220f50b16070b065941d9abba9e9b4f3"
+      "dst_sha": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd",
+      "src_sha": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd"
     },
     "ibelick--ui-skills": {
       "dst_sha": "6cd5a3c855eebd4d140afa1815dd0f5bf1b1419b",
@@ -343,16 +343,16 @@
       "src_sha": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2"
     },
     "mattpocock--skills": {
-      "dst_sha": "61703f8f71d668e40369940cc95e0d758d02e67b",
-      "src_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
+      "dst_sha": "349eb107553f051004ac8fb48323ba4e0e804193",
+      "src_sha": "349eb107553f051004ac8fb48323ba4e0e804193"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "9168eae7542e8dbc90676c618179ae65fc8c37dc",
-      "src_sha": "9168eae7542e8dbc90676c618179ae65fc8c37dc"
+      "dst_sha": "675f7f58bb35e97f05eea13ad38bdb2e90ed6250",
+      "src_sha": "675f7f58bb35e97f05eea13ad38bdb2e90ed6250"
     },
     "tt-a1i--archify": {
-      "dst_sha": "37d174b93361eb1a90db1e454a6eab946ddf1bb7",
-      "src_sha": "37d174b93361eb1a90db1e454a6eab946ddf1bb7"
+      "dst_sha": "d72ce31100bec34a8531c5f9b4c194054b8bf5ee",
+      "src_sha": "d72ce31100bec34a8531c5f9b4c194054b8bf5ee"
     },
     "vercel-labs--agent-skills": {
       "dst_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
@@ -471,8 +471,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "73b8de1728ddfcf92c31d024cbc21da6e64c2097",
-      "src_sha": "73b8de1728ddfcf92c31d024cbc21da6e64c2097"
+      "dst_sha": "b22004fbe2223acc11f1186ef60dc13d42d1a1f1",
+      "src_sha": "b22004fbe2223acc11f1186ef60dc13d42d1a1f1"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
