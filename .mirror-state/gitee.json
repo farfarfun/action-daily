@@ -347,8 +347,8 @@
       "src_sha": "61703f8f71d668e40369940cc95e0d758d02e67b"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "0361d37b95b8e437c1b1ab2573ef97f81f715532",
-      "src_sha": "0361d37b95b8e437c1b1ab2573ef97f81f715532"
+      "dst_sha": "92b418c58346aa79ab56c24983ced1a553078f30",
+      "src_sha": "92b418c58346aa79ab56c24983ced1a553078f30"
     },
     "tt-a1i--archify": {
       "dst_sha": "694919b8b402137380e97b4f65f0f9ae244cf622",
@@ -471,8 +471,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "e0d34893f03dd275d94efe5b253904aee0809c81",
-      "src_sha": "e0d34893f03dd275d94efe5b253904aee0809c81"
+      "dst_sha": "b3b0e5301848ec694937062e6089a7e2c6cc48dd",
+      "src_sha": "b3b0e5301848ec694937062e6089a7e2c6cc48dd"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
