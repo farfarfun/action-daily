@@ -291,8 +291,8 @@
       "src_sha": "9e6d1fbcd35e5907d8953f322466a9081eb3a317"
     },
     "addyosmani--agent-skills": {
-      "dst_sha": "57d90c8b288b6d87787e6451f24af6e095ef4488",
-      "src_sha": "57d90c8b288b6d87787e6451f24af6e095ef4488"
+      "dst_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
+      "src_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41"
     },
     "alirezarezvani--claude-skills": {
       "dst_sha": "40b19f35dbeb989f87fae219f700cbc7af635a61",
@@ -339,16 +339,16 @@
       "src_sha": "5087a0ab5b73590855296d5dd929caf71312b19e"
     },
     "jakubkrehel--skills": {
-      "dst_sha": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2",
-      "src_sha": "f8457b0f6c786ae1342d20ecd85ef8e332d652a2"
+      "dst_sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
+      "src_sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a"
     },
     "mattpocock--skills": {
       "dst_sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
       "src_sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "04a7811025d309f86f230b15be1f69a995615fff",
-      "src_sha": "04a7811025d309f86f230b15be1f69a995615fff"
+      "dst_sha": "a4537349183f3bc8c9a7d282d0c1ae479d0178e8",
+      "src_sha": "a4537349183f3bc8c9a7d282d0c1ae479d0178e8"
     },
     "tt-a1i--archify": {
       "dst_sha": "b6575d7d15aa5e9a5ba30bf3429fa4271e876afe",
@@ -471,8 +471,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "321bdce36ade6d72a7b6faf50538812b6b8fae8e",
-      "src_sha": "321bdce36ade6d72a7b6faf50538812b6b8fae8e"
+      "dst_sha": "4fd3eb7ba3c5dbf74e3a48265321867932a0a437",
+      "src_sha": "4fd3eb7ba3c5dbf74e3a48265321867932a0a437"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
