@@ -211,8 +211,8 @@
       "src_sha": "bef0480d53638b857bbe1d6f9e79deae52a54613"
     },
     "funread-cache": {
-      "dst_sha": "c36ff05d94ac995f8eade5fda16af426e80975ae",
-      "src_sha": "c36ff05d94ac995f8eade5fda16af426e80975ae"
+      "dst_sha": "af0e0adcbbb4f81fdc0b7b04ce81b1fc23f0cda3",
+      "src_sha": "af0e0adcbbb4f81fdc0b7b04ce81b1fc23f0cda3"
     },
     "funread-client": {
       "dst_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074",
@@ -347,8 +347,8 @@
       "src_sha": "349eb107553f051004ac8fb48323ba4e0e804193"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "38b383ff5f75c5f7d91879c01a70580b2f7290c5",
-      "src_sha": "38b383ff5f75c5f7d91879c01a70580b2f7290c5"
+      "dst_sha": "b81fb509104b60fb11be17ff3aabd0fbf9c95772",
+      "src_sha": "b81fb509104b60fb11be17ff3aabd0fbf9c95772"
     },
     "tt-a1i--archify": {
       "dst_sha": "b6575d7d15aa5e9a5ba30bf3429fa4271e876afe",
@@ -471,8 +471,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "82581b3048cf16c0df4c301cb6fce0834de1a148",
-      "src_sha": "82581b3048cf16c0df4c301cb6fce0834de1a148"
+      "dst_sha": "ed08c2201036718ae1b72d4d1ca5ebf40a4591da",
+      "src_sha": "ed08c2201036718ae1b72d4d1ca5ebf40a4591da"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
