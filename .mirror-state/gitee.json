@@ -335,8 +335,8 @@
       "src_sha": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd"
     },
     "ibelick--ui-skills": {
-      "dst_sha": "5087a0ab5b73590855296d5dd929caf71312b19e",
-      "src_sha": "5087a0ab5b73590855296d5dd929caf71312b19e"
+      "dst_sha": "e3749bd015f58eb4befb7f108aed7fa507a40eec",
+      "src_sha": "e3749bd015f58eb4befb7f108aed7fa507a40eec"
     },
     "jakubkrehel--skills": {
       "dst_sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
@@ -347,8 +347,8 @@
       "src_sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "f1f7c6ae2339fa463d82e5cd34c1440759b53428",
-      "src_sha": "f1f7c6ae2339fa463d82e5cd34c1440759b53428"
+      "dst_sha": "b3bfd6e69e11cb719bc3854c65a419e58f14dad4",
+      "src_sha": "b3bfd6e69e11cb719bc3854c65a419e58f14dad4"
     },
     "tt-a1i--archify": {
       "dst_sha": "b6575d7d15aa5e9a5ba30bf3429fa4271e876afe",
@@ -363,8 +363,8 @@
       "src_sha": "fbf1a44bbc4ba991ba6efdba08580f82dbbb8c75"
     },
     "wshobson--agents": {
-      "dst_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53",
-      "src_sha": "ec7a90c03fcb6a453bf79e14de611b23d04c1c53"
+      "dst_sha": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97",
+      "src_sha": "9b7e23a38c2224c4e5d04bcda73b690a529f9e97"
     },
     "yizhiyanhua-ai--fireworks-tech-graph": {
       "dst_sha": "8a6972ba36959aaf3e7d6803fe6fb560f86aa823",
@@ -471,8 +471,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "20b3a772ea7995a7bda0f76f90a56a9fc6b43ab3",
-      "src_sha": "20b3a772ea7995a7bda0f76f90a56a9fc6b43ab3"
+      "dst_sha": "0cae57789f577dc75cb38bd0471a55921a3b8753",
+      "src_sha": "0cae57789f577dc75cb38bd0471a55921a3b8753"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -607,8 +607,8 @@
       "src_sha": "549d7065049d4d5412097ef0eb391591ce894cfb"
     },
     "funclash-dev": {
-      "dst_sha": "3985c44019b42fe5c013e05033f9a9a383e2e32f",
-      "src_sha": "3985c44019b42fe5c013e05033f9a9a383e2e32f"
+      "dst_sha": "8d97becc47fbfa9c0d974d95e639f599a6a0b9af",
+      "src_sha": "8d97becc47fbfa9c0d974d95e639f599a6a0b9af"
     },
     "funcode": {
       "dst_sha": "50a13615ffaec355f371865a027d595c876def37",
