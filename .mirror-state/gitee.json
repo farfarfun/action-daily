@@ -351,12 +351,12 @@
       "src_sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a"
     },
     "mattpocock--skills": {
-      "dst_sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb",
-      "src_sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
+      "dst_sha": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
+      "src_sha": "688f28b1fffc493a91d0d92f4a41ec1a8a853194"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "19ba09de09548722650819d1aba5bf87060a3a6e",
-      "src_sha": "19ba09de09548722650819d1aba5bf87060a3a6e"
+      "dst_sha": "d1fd3f036a648cc7502c91aa23034d99c8f82c18",
+      "src_sha": "d1fd3f036a648cc7502c91aa23034d99c8f82c18"
     },
     "tt-a1i--archify": {
       "dst_sha": "b6575d7d15aa5e9a5ba30bf3429fa4271e876afe",
@@ -371,8 +371,8 @@
       "src_sha": "cf40f6eb937e8ec9212250622e95d59b276f6802"
     },
     "wshobson--agents": {
-      "dst_sha": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
-      "src_sha": "1f81e6c0ec110edb0886e731aefe325604aac4a7"
+      "dst_sha": "a8f1fd32948f9e3e395a6e7278efdf2ec2ae0c76",
+      "src_sha": "a8f1fd32948f9e3e395a6e7278efdf2ec2ae0c76"
     },
     "yizhiyanhua-ai--fireworks-tech-graph": {
       "dst_sha": "8a6972ba36959aaf3e7d6803fe6fb560f86aa823",
@@ -479,8 +479,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "7c2bfdbaebfe22b4500bca4305bc1d5a41907225",
-      "src_sha": "7c2bfdbaebfe22b4500bca4305bc1d5a41907225"
+      "dst_sha": "9f8f3efef1a23e2d07ce0d5d55c94a15c415a676",
+      "src_sha": "9f8f3efef1a23e2d07ce0d5d55c94a15c415a676"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -591,20 +591,20 @@
       "src_sha": "3a1b64ca0b5c31064c9ac757affe0166052212f6"
     },
     "funclash-api": {
-      "dst_sha": "61bd58a07a9305eb5b66c765e7ee108011b590af",
-      "src_sha": "61bd58a07a9305eb5b66c765e7ee108011b590af"
+      "dst_sha": "bc79d77f17303071a1a9739dfa8bf5097c029107",
+      "src_sha": "bc79d77f17303071a1a9739dfa8bf5097c029107"
     },
     "funclash-bak": {
       "dst_sha": "ab1864d540a5c54a0627fcb4f37a98f6c79caf19",
       "src_sha": "ab1864d540a5c54a0627fcb4f37a98f6c79caf19"
     },
     "funclash-cli": {
-      "dst_sha": "a777a5fe0db2af697af1f9565fea04781c6c0323",
-      "src_sha": "a777a5fe0db2af697af1f9565fea04781c6c0323"
+      "dst_sha": "af03cadd91e27420ae41b97131c5a871435cc64e",
+      "src_sha": "af03cadd91e27420ae41b97131c5a871435cc64e"
     },
     "funclash-client": {
-      "dst_sha": "03375487ee291f13ee2d5ee6e1e9b37227977494",
-      "src_sha": "03375487ee291f13ee2d5ee6e1e9b37227977494"
+      "dst_sha": "0908f33063255854efb21175644770a69c7fab61",
+      "src_sha": "0908f33063255854efb21175644770a69c7fab61"
     },
     "funclash-core": {
       "dst_sha": "fcaafd445e683a35aecf33aee06ae28b2f9a2d92",
@@ -615,8 +615,8 @@
       "src_sha": "549d7065049d4d5412097ef0eb391591ce894cfb"
     },
     "funclash-dev": {
-      "dst_sha": "499e5fdc408b66620dedb938a6a204e1a01cde54",
-      "src_sha": "499e5fdc408b66620dedb938a6a204e1a01cde54"
+      "dst_sha": "4d08d86c8603c40364f2a376b394c843603248bb",
+      "src_sha": "4d08d86c8603c40364f2a376b394c843603248bb"
     },
     "funcode": {
       "dst_sha": "50a13615ffaec355f371865a027d595c876def37",
@@ -855,16 +855,16 @@
       "src_sha": "9759f0798998d1a69fcb7d4c73c02bce71755aba"
     },
     "funmill-agents": {
-      "dst_sha": "77f6a7ccb6e8ebe397f7189916f4a10516939ca9",
-      "src_sha": "77f6a7ccb6e8ebe397f7189916f4a10516939ca9"
+      "dst_sha": "fbb8db25b6a5023ae05a43d6cbf9dd3350e04966",
+      "src_sha": "fbb8db25b6a5023ae05a43d6cbf9dd3350e04966"
     },
     "funmill-api": {
-      "dst_sha": "f0553fb7e1a2a59cb91d82c2a7d9f3b44bb8bd30",
-      "src_sha": "f0553fb7e1a2a59cb91d82c2a7d9f3b44bb8bd30"
+      "dst_sha": "a7fbb0314462d261c0251deefc892f7826bfa57d",
+      "src_sha": "a7fbb0314462d261c0251deefc892f7826bfa57d"
     },
     "funmill-dev": {
-      "dst_sha": "9810349c41227b5fd3e8c1c1be8df51deeefb508",
-      "src_sha": "9810349c41227b5fd3e8c1c1be8df51deeefb508"
+      "dst_sha": "47b0b60ac47d7215d6fe60af5477887659b7064d",
+      "src_sha": "47b0b60ac47d7215d6fe60af5477887659b7064d"
     },
     "funmill-sdk": {
       "dst_sha": "fc98ff571e93acca4b27364e66e4e0089bc870cf",
