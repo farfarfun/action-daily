@@ -211,8 +211,8 @@
       "src_sha": "bef0480d53638b857bbe1d6f9e79deae52a54613"
     },
     "funread-cache": {
-      "dst_sha": "21865d8aaaba2ef47224c13ebd9a5974ab97366b",
-      "src_sha": "21865d8aaaba2ef47224c13ebd9a5974ab97366b"
+      "dst_sha": "cabb2424beeab24e7ff1d4898a7d0db077a7b6a9",
+      "src_sha": "cabb2424beeab24e7ff1d4898a7d0db077a7b6a9"
     },
     "funread-client": {
       "dst_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074",
@@ -291,24 +291,24 @@
       "src_sha": "9e6d1fbcd35e5907d8953f322466a9081eb3a317"
     },
     "addyosmani--agent-skills": {
-      "dst_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41",
-      "src_sha": "6d9652ef3c1d10676d2bd61284e66c86cd3c6b41"
+      "dst_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
+      "src_sha": "702dac3bb2282d8c88c003acb15070e21331cd08"
     },
     "alirezarezvani--claude-skills": {
       "dst_sha": "40b19f35dbeb989f87fae219f700cbc7af635a61",
       "src_sha": "40b19f35dbeb989f87fae219f700cbc7af635a61"
     },
     "anbeime--skill": {
-      "dst_sha": "9d652d4f2f89c831c332d5f259c2e6eefdb183b9",
-      "src_sha": "9d652d4f2f89c831c332d5f259c2e6eefdb183b9"
+      "dst_sha": "69a58e1157723ce2b7c9ad290f834e14defd22c6",
+      "src_sha": "69a58e1157723ce2b7c9ad290f834e14defd22c6"
     },
     "andrewyng--context-hub": {
       "dst_sha": "67dcbeb2eb42c808549f08397920ad58be7c2206",
       "src_sha": "67dcbeb2eb42c808549f08397920ad58be7c2206"
     },
     "anthropics--skills": {
-      "dst_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-      "src_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
+      "dst_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "src_sha": "719bc4d770751e89b8937629f83a2f87bcdef070"
     },
     "dietrichgebert--ponytail": {
       "dst_sha": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
@@ -335,8 +335,8 @@
       "src_sha": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd"
     },
     "ibelick--ui-skills": {
-      "dst_sha": "e3749bd015f58eb4befb7f108aed7fa507a40eec",
-      "src_sha": "e3749bd015f58eb4befb7f108aed7fa507a40eec"
+      "dst_sha": "21136ef31f2d8ba3763a252726be9206237daa32",
+      "src_sha": "21136ef31f2d8ba3763a252726be9206237daa32"
     },
     "jakubkrehel--skills": {
       "dst_sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
@@ -347,8 +347,8 @@
       "src_sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "e5a7ae110fdb0eb85f3c9745ede186857ae029fd",
-      "src_sha": "e5a7ae110fdb0eb85f3c9745ede186857ae029fd"
+      "dst_sha": "2da0047a80ddc1161d534596cec6f57e8439c9f5",
+      "src_sha": "2da0047a80ddc1161d534596cec6f57e8439c9f5"
     },
     "tt-a1i--archify": {
       "dst_sha": "b6575d7d15aa5e9a5ba30bf3429fa4271e876afe",
@@ -363,8 +363,8 @@
       "src_sha": "248fea646fa7fdc2ebee05b7c083550047bc884b"
     },
     "wshobson--agents": {
-      "dst_sha": "ff6f98527df6232608e6915b089f762b289b39d1",
-      "src_sha": "ff6f98527df6232608e6915b089f762b289b39d1"
+      "dst_sha": "1f81e6c0ec110edb0886e731aefe325604aac4a7",
+      "src_sha": "1f81e6c0ec110edb0886e731aefe325604aac4a7"
     },
     "yizhiyanhua-ai--fireworks-tech-graph": {
       "dst_sha": "8a6972ba36959aaf3e7d6803fe6fb560f86aa823",
@@ -471,8 +471,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "479bddbebd220ae0fc6ab375c7297c25b1483420",
-      "src_sha": "479bddbebd220ae0fc6ab375c7297c25b1483420"
+      "dst_sha": "686ff145f89590f2dba537e41dd40008b6ba2372",
+      "src_sha": "686ff145f89590f2dba537e41dd40008b6ba2372"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
