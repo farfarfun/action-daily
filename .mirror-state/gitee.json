@@ -307,8 +307,8 @@
       "src_sha": "67dcbeb2eb42c808549f08397920ad58be7c2206"
     },
     "anthropics--skills": {
-      "dst_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0",
-      "src_sha": "c82f95bc9d46711013adb11f692bcd915f559ce0"
+      "dst_sha": "719bc4d770751e89b8937629f83a2f87bcdef070",
+      "src_sha": "719bc4d770751e89b8937629f83a2f87bcdef070"
     },
     "dietrichgebert--ponytail": {
       "dst_sha": "c01848810e995f356b91dfcf5d1d24fa8c5dda67",
@@ -335,8 +335,8 @@
       "src_sha": "7b01aa91a3f0074dadc00d6d4b3d098ab12dcbfd"
     },
     "ibelick--ui-skills": {
-      "dst_sha": "e3749bd015f58eb4befb7f108aed7fa507a40eec",
-      "src_sha": "e3749bd015f58eb4befb7f108aed7fa507a40eec"
+      "dst_sha": "21136ef31f2d8ba3763a252726be9206237daa32",
+      "src_sha": "21136ef31f2d8ba3763a252726be9206237daa32"
     },
     "jakubkrehel--skills": {
       "dst_sha": "2c72762dbc0c87b787ee4ec3e8c9de2579e57c5a",
@@ -347,8 +347,8 @@
       "src_sha": "6634aff3416b6cd9cc6ac825ab68349096ff35eb"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "e5a7ae110fdb0eb85f3c9745ede186857ae029fd",
-      "src_sha": "e5a7ae110fdb0eb85f3c9745ede186857ae029fd"
+      "dst_sha": "2165fff2a739bb735df91869d7c2cf8c74f9d0be",
+      "src_sha": "2165fff2a739bb735df91869d7c2cf8c74f9d0be"
     },
     "tt-a1i--archify": {
       "dst_sha": "b6575d7d15aa5e9a5ba30bf3429fa4271e876afe",
@@ -363,8 +363,8 @@
       "src_sha": "248fea646fa7fdc2ebee05b7c083550047bc884b"
     },
     "wshobson--agents": {
-      "dst_sha": "ff6f98527df6232608e6915b089f762b289b39d1",
-      "src_sha": "ff6f98527df6232608e6915b089f762b289b39d1"
+      "dst_sha": "15c4f5e3c00305eb0824b795c2a7d12368ae1f6a",
+      "src_sha": "15c4f5e3c00305eb0824b795c2a7d12368ae1f6a"
     },
     "yizhiyanhua-ai--fireworks-tech-graph": {
       "dst_sha": "8a6972ba36959aaf3e7d6803fe6fb560f86aa823",
@@ -471,8 +471,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "479bddbebd220ae0fc6ab375c7297c25b1483420",
-      "src_sha": "479bddbebd220ae0fc6ab375c7297c25b1483420"
+      "dst_sha": "686ff145f89590f2dba537e41dd40008b6ba2372",
+      "src_sha": "686ff145f89590f2dba537e41dd40008b6ba2372"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
