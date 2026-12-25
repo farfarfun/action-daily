@@ -207,8 +207,8 @@
       "src_sha": "2c7cffdb9b13eb72d2b86d6cf8dc6adfc5c13e2c"
     },
     "funread-app-flutter": {
-      "dst_sha": "053b1b2d64f3d490c597b1802b6db81f8d345746",
-      "src_sha": "053b1b2d64f3d490c597b1802b6db81f8d345746"
+      "dst_sha": "aa34cee89a2dc52f88c40b934fad0d8cf606e3a3",
+      "src_sha": "aa34cee89a2dc52f88c40b934fad0d8cf606e3a3"
     },
     "funread-cache": {
       "dst_sha": "e5432f8b9a9abc2b565cb1bdedc11d712af12403",
@@ -479,8 +479,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "9e3a12850f20007744eced05bd9ed3d916aa2d06",
-      "src_sha": "9e3a12850f20007744eced05bd9ed3d916aa2d06"
+      "dst_sha": "f2375fadf6eaaf5b8f811a693f17191e48d1a237",
+      "src_sha": "f2375fadf6eaaf5b8f811a693f17191e48d1a237"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
