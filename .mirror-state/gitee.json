@@ -271,8 +271,8 @@
       "src_sha": "3e184603f5489ab152a945f64c256579d3e200a2"
     },
     "Agents365-ai--drawio-skill": {
-      "dst_sha": "c1f3c6d4cc201e71dbb295b40f06eb2963fe76f0",
-      "src_sha": "c1f3c6d4cc201e71dbb295b40f06eb2963fe76f0"
+      "dst_sha": "64032d259abf538cd31233abb202ee51c4b0519f",
+      "src_sha": "64032d259abf538cd31233abb202ee51c4b0519f"
     },
     "ComposioHQ--awesome-claude-skills": {
       "dst_sha": "be2a406907dbc61b73e6827ded415c96139d13a2",
@@ -303,8 +303,8 @@
       "src_sha": "40b19f35dbeb989f87fae219f700cbc7af635a61"
     },
     "anbeime--skill": {
-      "dst_sha": "73596198b603aedf5bce3133bf2222abac1d7636",
-      "src_sha": "73596198b603aedf5bce3133bf2222abac1d7636"
+      "dst_sha": "57e60b74e2a27b16aab9824af93698f22199ac6e",
+      "src_sha": "57e60b74e2a27b16aab9824af93698f22199ac6e"
     },
     "andrewyng--context-hub": {
       "dst_sha": "67dcbeb2eb42c808549f08397920ad58be7c2206",
@@ -355,12 +355,12 @@
       "src_sha": "688f28b1fffc493a91d0d92f4a41ec1a8a853194"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "e7dc0d5461051be3b2452955d43ba147d1ca957c",
-      "src_sha": "e7dc0d5461051be3b2452955d43ba147d1ca957c"
+      "dst_sha": "4ad168188726bc6c5c19c41881ba8e4fa14ee2ee",
+      "src_sha": "4ad168188726bc6c5c19c41881ba8e4fa14ee2ee"
     },
     "tt-a1i--archify": {
-      "dst_sha": "f12ba73ab145b6461fd81f23adfa4c603d2d16f8",
-      "src_sha": "f12ba73ab145b6461fd81f23adfa4c603d2d16f8"
+      "dst_sha": "61a8366a3cb50b2c6c69a0b9570adce324bcce15",
+      "src_sha": "61a8366a3cb50b2c6c69a0b9570adce324bcce15"
     },
     "vercel-labs--agent-skills": {
       "dst_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
@@ -479,8 +479,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "5fc4cb106725165d66af0196c870c1cbbeff7a6d",
-      "src_sha": "5fc4cb106725165d66af0196c870c1cbbeff7a6d"
+      "dst_sha": "098ac760a709c2dc011257dafb8cf95fdb253ffc",
+      "src_sha": "098ac760a709c2dc011257dafb8cf95fdb253ffc"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
