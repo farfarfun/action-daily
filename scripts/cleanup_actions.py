@@ -40,7 +40,7 @@ def cleanup(repo, cutoff):
 
 
 def main():
-    cutoff = (datetime.now(timezone.utc) - timedelta(days=7)).strftime(
+    cutoff = (datetime.now(timezone.utc) - timedelta(days=3)).strftime(
         "%Y-%m-%dT%H:%M:%SZ"
     )
     repos = api(
