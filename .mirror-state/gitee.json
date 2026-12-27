@@ -487,8 +487,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "68c598e34c857a7d1f4ef0ef2a02ea7dcad13c00",
-      "src_sha": "68c598e34c857a7d1f4ef0ef2a02ea7dcad13c00"
+      "dst_sha": "f03bf7283fbe045e50ceff70930e89cdf79db158",
+      "src_sha": "f03bf7283fbe045e50ceff70930e89cdf79db158"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
