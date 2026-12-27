@@ -6,6 +6,13 @@ farfarfun 组织的定时任务集合：把公开仓库镜像同步到 Gitee，�
 
 本仓库只有 GitHub Actions workflow 和配套的 Python 脚本，不是可安装的包，没有 PyPI 发布。
 
+## 清理 Actions 运行记录
+
+`cleanup-actions.yml` 每天北京时间 04:37 运行，也可在 Actions 页面手动触发。
+它使用组织密钥 `ACTION_GITHUB_TOKEN`（须能读取所有仓库并写入 Actions），
+清理 `farfarfun` 组织内创建超过 7 天且已结束的运行。GitHub 会一并删除关联日志和制品。
+不清理 Actions 缓存或 Release 附件。手动触发也会直接删除，无法撤销。
+
 ## Mirror to Gitee
 
 `Mirror to Gitee` 每 2 小时增量运行一次，每天额外跑一次全量（Asia/Shanghai 凌晨），

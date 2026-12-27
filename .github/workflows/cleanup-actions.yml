@@ -1,0 +1,24 @@
+name: Clean up old Actions runs
+
+on:
+  schedule:
+    - cron: '37 20 * * *'  # 北京时间 04:37
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency: cleanup-actions
+
+jobs:
+  cleanup:
+    if: github.repository == 'farfarfun/action-daily' && github.ref == 'refs/heads/master'
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Delete completed runs older than seven days and their artifacts
+        env:
+          GH_TOKEN: ${{ secrets.ACTION_GITHUB_TOKEN }}
+        run: python3 scripts/cleanup_actions.py

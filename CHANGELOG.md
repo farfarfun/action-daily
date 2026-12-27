@@ -4,6 +4,10 @@ All notable changes to this repository are documented in this file.
 
 ## Unreleased
 
+### 新增
+
+- 每天清理 farfarfun 组织内创建超过 7 天的已结束 Actions 运行及关联制品。
+
 ### 修复
 
 - Stop the Codex audit with a non-zero status when one or more repository clones,
