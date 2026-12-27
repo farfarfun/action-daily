@@ -363,12 +363,12 @@
       "src_sha": "c00d7366b32ef2322bdf338c32962d7599c189d9"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "289441d242bef090435f4fc8e09df86769f4e2f2",
-      "src_sha": "289441d242bef090435f4fc8e09df86769f4e2f2"
+      "dst_sha": "9753421da28c565dcccf5379596c9da8b94304c8",
+      "src_sha": "9753421da28c565dcccf5379596c9da8b94304c8"
     },
     "tt-a1i--archify": {
-      "dst_sha": "877e195f61f44bb814edae533819acb0fe8ef92e",
-      "src_sha": "877e195f61f44bb814edae533819acb0fe8ef92e"
+      "dst_sha": "4bf3d33a43a7f95e8c0af6c6194eafda4fcc8c87",
+      "src_sha": "4bf3d33a43a7f95e8c0af6c6194eafda4fcc8c87"
     },
     "vercel-labs--agent-skills": {
       "dst_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
@@ -487,8 +487,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "30d4bf42cb9a9f72c278056d26e05086af30b818",
-      "src_sha": "30d4bf42cb9a9f72c278056d26e05086af30b818"
+      "dst_sha": "68c598e34c857a7d1f4ef0ef2a02ea7dcad13c00",
+      "src_sha": "68c598e34c857a7d1f4ef0ef2a02ea7dcad13c00"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
