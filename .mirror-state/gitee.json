@@ -206,6 +206,10 @@
       "dst_sha": "2c7cffdb9b13eb72d2b86d6cf8dc6adfc5c13e2c",
       "src_sha": "2c7cffdb9b13eb72d2b86d6cf8dc6adfc5c13e2c"
     },
+    "funread-app-api": {
+      "dst_sha": "aa11968db600b06d03b6d1a88b65224f7765327b",
+      "src_sha": "aa11968db600b06d03b6d1a88b65224f7765327b"
+    },
     "funread-app-core": {
       "dst_sha": "d823fe39d5143c145a88c8cd69090c36e29a03fb",
       "src_sha": "d823fe39d5143c145a88c8cd69090c36e29a03fb"
@@ -355,16 +359,16 @@
       "src_sha": "0c1a63218beb7600046ab5e8b5bd6b6518468a36"
     },
     "mattpocock--skills": {
-      "dst_sha": "688f28b1fffc493a91d0d92f4a41ec1a8a853194",
-      "src_sha": "688f28b1fffc493a91d0d92f4a41ec1a8a853194"
+      "dst_sha": "c00d7366b32ef2322bdf338c32962d7599c189d9",
+      "src_sha": "c00d7366b32ef2322bdf338c32962d7599c189d9"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "50ddda90425bd35891692cb0fc9b3decbc788810",
-      "src_sha": "50ddda90425bd35891692cb0fc9b3decbc788810"
+      "dst_sha": "289441d242bef090435f4fc8e09df86769f4e2f2",
+      "src_sha": "289441d242bef090435f4fc8e09df86769f4e2f2"
     },
     "tt-a1i--archify": {
-      "dst_sha": "61a8366a3cb50b2c6c69a0b9570adce324bcce15",
-      "src_sha": "61a8366a3cb50b2c6c69a0b9570adce324bcce15"
+      "dst_sha": "877e195f61f44bb814edae533819acb0fe8ef92e",
+      "src_sha": "877e195f61f44bb814edae533819acb0fe8ef92e"
     },
     "vercel-labs--agent-skills": {
       "dst_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97",
@@ -405,60 +409,60 @@
       "src_sha": "6601db2684d4a5d7219056d97042be54743fbb2a"
     },
     "utools-funcalendar": {
-      "dst_sha": "d3979029cda472a9339aacf825a4f7c001b63a08",
-      "src_sha": "d3979029cda472a9339aacf825a4f7c001b63a08"
+      "dst_sha": "cc32277c68e115cc345541977fee74097566b4f6",
+      "src_sha": "cc32277c68e115cc345541977fee74097566b4f6"
     },
     "utools-funchat": {
-      "dst_sha": "aea944f53060159ff4b58c954704c64a0c087f7b",
-      "src_sha": "aea944f53060159ff4b58c954704c64a0c087f7b"
+      "dst_sha": "947f3a41831e5dce39f2afe09a7aae383ca81048",
+      "src_sha": "947f3a41831e5dce39f2afe09a7aae383ca81048"
     },
     "utools-funcolor": {
-      "dst_sha": "6759611d95fbb92561a1a2f950c46d4f45d2df52",
-      "src_sha": "6759611d95fbb92561a1a2f950c46d4f45d2df52"
+      "dst_sha": "fc9f4ddc9e6b4608ca015fee66d5dc25d3d7d69e",
+      "src_sha": "fc9f4ddc9e6b4608ca015fee66d5dc25d3d7d69e"
     },
     "utools-fundata": {
-      "dst_sha": "3d951c4d29686086c14faaab59c3118958524859",
-      "src_sha": "3d951c4d29686086c14faaab59c3118958524859"
+      "dst_sha": "8fbeddabbb9035b931aa8af78f8f9f0b417c7617",
+      "src_sha": "8fbeddabbb9035b931aa8af78f8f9f0b417c7617"
     },
     "utools-fundoc": {
-      "dst_sha": "913f072e56953468f5ca7375098b0b7e093effe7",
-      "src_sha": "913f072e56953468f5ca7375098b0b7e093effe7"
+      "dst_sha": "ed5280546ec03ef70009b0a40afc1876ca2b4619",
+      "src_sha": "ed5280546ec03ef70009b0a40afc1876ca2b4619"
     },
     "utools-funimage": {
-      "dst_sha": "9d929b97945e0c6a97af18a0dfd9c40622e33973",
-      "src_sha": "9d929b97945e0c6a97af18a0dfd9c40622e33973"
+      "dst_sha": "17d901df5d892039ba5a35357bc9dbff9f7903c6",
+      "src_sha": "17d901df5d892039ba5a35357bc9dbff9f7903c6"
     },
     "utools-funjson": {
-      "dst_sha": "806eeac0ab7db7878970e762c219d5a192473f4e",
-      "src_sha": "806eeac0ab7db7878970e762c219d5a192473f4e"
+      "dst_sha": "8d0b23ff431858b6cb47e08a7bc63bcd43dfa14e",
+      "src_sha": "8d0b23ff431858b6cb47e08a7bc63bcd43dfa14e"
     },
     "utools-funlink": {
       "dst_sha": "164f8e373d8a912f5e2f63ba1f6317f574649470",
       "src_sha": "164f8e373d8a912f5e2f63ba1f6317f574649470"
     },
     "utools-funmeme": {
-      "dst_sha": "bce93595c92b6cfb2359ec82d5ec4a49b79f767e",
-      "src_sha": "bce93595c92b6cfb2359ec82d5ec4a49b79f767e"
+      "dst_sha": "202a08eae1fcb36b7ecad325bc131cc84fbb6187",
+      "src_sha": "202a08eae1fcb36b7ecad325bc131cc84fbb6187"
     },
     "utools-funotp": {
       "dst_sha": "c8ca329677e60e32fae96d6c1765847bb067cd61",
       "src_sha": "c8ca329677e60e32fae96d6c1765847bb067cd61"
     },
     "utools-funqr": {
-      "dst_sha": "1ffee87c2ed7ad97fa3da509b0a1f0315d675450",
-      "src_sha": "1ffee87c2ed7ad97fa3da509b0a1f0315d675450"
+      "dst_sha": "d43c3c3fc5c2d24e14310c09f702043244c8c6a0",
+      "src_sha": "d43c3c3fc5c2d24e14310c09f702043244c8c6a0"
     },
     "utools-funsecret": {
-      "dst_sha": "5cdd49d9eb0fb6a549dd522264b00fd5d8569da4",
-      "src_sha": "5cdd49d9eb0fb6a549dd522264b00fd5d8569da4"
+      "dst_sha": "716944bbb2d5eb93f35095483b47d67c6dd07334",
+      "src_sha": "716944bbb2d5eb93f35095483b47d67c6dd07334"
     },
     "utools-funtime": {
-      "dst_sha": "a8b85065e8fc4fe716343c69ccf9ba992ce3d714",
-      "src_sha": "a8b85065e8fc4fe716343c69ccf9ba992ce3d714"
+      "dst_sha": "6601cce91067cbc4b8280e83994f5c869641b53b",
+      "src_sha": "6601cce91067cbc4b8280e83994f5c869641b53b"
     },
     "utools-funvideo": {
-      "dst_sha": "fbcc0dd05ddef2bbe37dca6ea53a7034ec6b2d5a",
-      "src_sha": "fbcc0dd05ddef2bbe37dca6ea53a7034ec6b2d5a"
+      "dst_sha": "81306a56fdabf4d172611d4f7a6a08873acbfe1d",
+      "src_sha": "81306a56fdabf4d172611d4f7a6a08873acbfe1d"
     },
     "utools-mobile": {
       "dst_sha": "f730f86f9c1f1af0e87c7815090107b5a6e69eb9",
@@ -483,8 +487,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "c58322268220587ec9234722f0fe6dbdf6b9bf11",
-      "src_sha": "c58322268220587ec9234722f0fe6dbdf6b9bf11"
+      "dst_sha": "30d4bf42cb9a9f72c278056d26e05086af30b818",
+      "src_sha": "30d4bf42cb9a9f72c278056d26e05086af30b818"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -663,8 +667,8 @@
       "src_sha": "dd8fdfef67c5b829ae5a5b07c9d4ab439b3e5ffe"
     },
     "fundeploy": {
-      "dst_sha": "96b97efe59d8a1ab9870961d3f3cffe872f276f9",
-      "src_sha": "96b97efe59d8a1ab9870961d3f3cffe872f276f9"
+      "dst_sha": "7e19b172f568beb8055d1e88c56a92a32b52f18e",
+      "src_sha": "7e19b172f568beb8055d1e88c56a92a32b52f18e"
     },
     "fundev-api": {
       "dst_sha": "b6420b6c790e7d401531ca94bf6482370d4919e5",
@@ -726,6 +730,30 @@
       "dst_sha": "ada94a7f7d53ca02b67f1df421e3e34a79c8087b",
       "src_sha": "ada94a7f7d53ca02b67f1df421e3e34a79c8087b"
     },
+    "funfleet": {
+      "dst_sha": "52bac62849abd18e7aaaa3a68a97c413447377dd",
+      "src_sha": "52bac62849abd18e7aaaa3a68a97c413447377dd"
+    },
+    "funfleet-api": {
+      "dst_sha": "efca026f242a59599edd767183c11110a88a2ef6",
+      "src_sha": "efca026f242a59599edd767183c11110a88a2ef6"
+    },
+    "funfleet-cli": {
+      "dst_sha": "2088d55c58734363f8121ec110e944c7f6d191b8",
+      "src_sha": "2088d55c58734363f8121ec110e944c7f6d191b8"
+    },
+    "funfleet-client": {
+      "dst_sha": "f0495ef0574683f8ba1b7911880dc045554a4fdc",
+      "src_sha": "f0495ef0574683f8ba1b7911880dc045554a4fdc"
+    },
+    "funfleet-core": {
+      "dst_sha": "cf9935035ef51213d8e93646ab02197f4fd2c489",
+      "src_sha": "cf9935035ef51213d8e93646ab02197f4fd2c489"
+    },
+    "funfleet-dev": {
+      "dst_sha": "52961df14912aeba33489c8ad6cbdd358058dc13",
+      "src_sha": "52961df14912aeba33489c8ad6cbdd358058dc13"
+    },
     "funflix": {
       "dst_sha": "1ea5864a4f341af15e77c59395904773c522f276",
       "src_sha": "1ea5864a4f341af15e77c59395904773c522f276"
@@ -759,8 +787,8 @@
       "src_sha": "76d3f1d1183e3aaedb000897e56e171491b72876"
     },
     "funget": {
-      "dst_sha": "1cb6ad434de92643df824213df6bc0c589f8ea40",
-      "src_sha": "1cb6ad434de92643df824213df6bc0c589f8ea40"
+      "dst_sha": "714599cf3778c698ac2bd003847a590a32574a74",
+      "src_sha": "714599cf3778c698ac2bd003847a590a32574a74"
     },
     "fungod": {
       "dst_sha": "5c3ff18d8a9f036caf49df97ccd8fa1a71057beb",
@@ -1115,8 +1143,8 @@
       "src_sha": "b1f483211ec545f5eab382ec01e16a6f8d3f6053"
     },
     "packages": {
-      "dst_sha": "745229458b3d374b4e389aae675aeacbeccb7900",
-      "src_sha": "745229458b3d374b4e389aae675aeacbeccb7900"
+      "dst_sha": "ea2962d7381020dd9612e8dc9e64232e8af81c70",
+      "src_sha": "ea2962d7381020dd9612e8dc9e64232e8af81c70"
     },
     "paper-agent": {
       "dst_sha": "33d60a6175104ad6a2e762e96c0c9931b92c9c80",
