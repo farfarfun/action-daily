@@ -279,8 +279,8 @@
       "src_sha": "3e184603f5489ab152a945f64c256579d3e200a2"
     },
     "Agents365-ai--drawio-skill": {
-      "dst_sha": "64032d259abf538cd31233abb202ee51c4b0519f",
-      "src_sha": "64032d259abf538cd31233abb202ee51c4b0519f"
+      "dst_sha": "a0f91f2bf809014d8fa6981454a268f857fdaf3c",
+      "src_sha": "a0f91f2bf809014d8fa6981454a268f857fdaf3c"
     },
     "ComposioHQ--awesome-claude-skills": {
       "dst_sha": "be2a406907dbc61b73e6827ded415c96139d13a2",
@@ -363,8 +363,8 @@
       "src_sha": "558baad362af1352fb24c7998d758ba15ed8d581"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "0e2a40474339f3f25a406133f8088829a115d0f2",
-      "src_sha": "0e2a40474339f3f25a406133f8088829a115d0f2"
+      "dst_sha": "afa6c59bc513c4149d8cafe4b7861480ef8a0680",
+      "src_sha": "afa6c59bc513c4149d8cafe4b7861480ef8a0680"
     },
     "tt-a1i--archify": {
       "dst_sha": "4bf3d33a43a7f95e8c0af6c6194eafda4fcc8c87",
@@ -375,8 +375,8 @@
       "src_sha": "18e8440f8e9eebe072fe1617bf19af957e942a97"
     },
     "vercel-labs--skills": {
-      "dst_sha": "436f0555edcbe144e517d94f129ae4370e6db7bc",
-      "src_sha": "436f0555edcbe144e517d94f129ae4370e6db7bc"
+      "dst_sha": "d39719a60cc463f507bec94c362b15b2bdd08a4e",
+      "src_sha": "d39719a60cc463f507bec94c362b15b2bdd08a4e"
     },
     "wshobson--agents": {
       "dst_sha": "6bd882757248cbe78282d8625b61fec169bf3045",
@@ -487,8 +487,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "6aacf0242914f2a79ce425b6dc5561df5fec7976",
-      "src_sha": "6aacf0242914f2a79ce425b6dc5561df5fec7976"
+      "dst_sha": "53e68657aa820eaaf4b6c369e5fb15948501ec1b",
+      "src_sha": "53e68657aa820eaaf4b6c369e5fb15948501ec1b"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -611,8 +611,8 @@
       "src_sha": "af03cadd91e27420ae41b97131c5a871435cc64e"
     },
     "funclash-client": {
-      "dst_sha": "a19d2f9111a9ac77457afe5111713a8140706510",
-      "src_sha": "a19d2f9111a9ac77457afe5111713a8140706510"
+      "dst_sha": "9505e815b812ad8a20f71973a1f3e8b00a1490f5",
+      "src_sha": "9505e815b812ad8a20f71973a1f3e8b00a1490f5"
     },
     "funclash-core": {
       "dst_sha": "fcaafd445e683a35aecf33aee06ae28b2f9a2d92",
@@ -623,8 +623,8 @@
       "src_sha": "549d7065049d4d5412097ef0eb391591ce894cfb"
     },
     "funclash-dev": {
-      "dst_sha": "0f5ffff7947a0d70dd28911690be9c19dfc57f8a",
-      "src_sha": "0f5ffff7947a0d70dd28911690be9c19dfc57f8a"
+      "dst_sha": "1d363d29bbe79e98c99cb793c7138cddc3c4c4e7",
+      "src_sha": "1d363d29bbe79e98c99cb793c7138cddc3c4c4e7"
     },
     "funcode": {
       "dst_sha": "50a13615ffaec355f371865a027d595c876def37",
