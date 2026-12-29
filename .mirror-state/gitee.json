@@ -487,8 +487,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "3bd3d129d07c64bdea42677f9bb2c597d064f94c",
-      "src_sha": "3bd3d129d07c64bdea42677f9bb2c597d064f94c"
+      "dst_sha": "b86b29efed5d999cad4ffdba2bd543ad1fa5ced7",
+      "src_sha": "b86b29efed5d999cad4ffdba2bd543ad1fa5ced7"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -667,8 +667,8 @@
       "src_sha": "dd8fdfef67c5b829ae5a5b07c9d4ab439b3e5ffe"
     },
     "fundeploy": {
-      "dst_sha": "9bf17d5418392efe301405e33abb8ea16f830963",
-      "src_sha": "9bf17d5418392efe301405e33abb8ea16f830963"
+      "dst_sha": "8cee05b1258428a3e466f77d47e25d54164740c8",
+      "src_sha": "8cee05b1258428a3e466f77d47e25d54164740c8"
     },
     "fundev-api": {
       "dst_sha": "b6420b6c790e7d401531ca94bf6482370d4919e5",
@@ -1143,8 +1143,8 @@
       "src_sha": "b1f483211ec545f5eab382ec01e16a6f8d3f6053"
     },
     "packages": {
-      "dst_sha": "ea2962d7381020dd9612e8dc9e64232e8af81c70",
-      "src_sha": "ea2962d7381020dd9612e8dc9e64232e8af81c70"
+      "dst_sha": "0d7e491972e65af7df76d6e9a25bef03b7e49f3d",
+      "src_sha": "0d7e491972e65af7df76d6e9a25bef03b7e49f3d"
     },
     "paper-agent": {
       "dst_sha": "33d60a6175104ad6a2e762e96c0c9931b92c9c80",
