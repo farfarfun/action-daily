@@ -487,8 +487,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "53e68657aa820eaaf4b6c369e5fb15948501ec1b",
-      "src_sha": "53e68657aa820eaaf4b6c369e5fb15948501ec1b"
+      "dst_sha": "3bd3d129d07c64bdea42677f9bb2c597d064f94c",
+      "src_sha": "3bd3d129d07c64bdea42677f9bb2c597d064f94c"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -667,8 +667,8 @@
       "src_sha": "dd8fdfef67c5b829ae5a5b07c9d4ab439b3e5ffe"
     },
     "fundeploy": {
-      "dst_sha": "7e19b172f568beb8055d1e88c56a92a32b52f18e",
-      "src_sha": "7e19b172f568beb8055d1e88c56a92a32b52f18e"
+      "dst_sha": "97738ab1b98a3d3a3fcd137e958bdc73e577af48",
+      "src_sha": "97738ab1b98a3d3a3fcd137e958bdc73e577af48"
     },
     "fundev-api": {
       "dst_sha": "b6420b6c790e7d401531ca94bf6482370d4919e5",
@@ -731,28 +731,28 @@
       "src_sha": "ada94a7f7d53ca02b67f1df421e3e34a79c8087b"
     },
     "funfleet": {
-      "dst_sha": "6dd01ceebd383e9a531729fc0dbcaf0450254372",
-      "src_sha": "6dd01ceebd383e9a531729fc0dbcaf0450254372"
+      "dst_sha": "260d89edde297f3c0293c04973676916964983ff",
+      "src_sha": "260d89edde297f3c0293c04973676916964983ff"
     },
     "funfleet-api": {
-      "dst_sha": "82cfda796e6db8f6ca91e114beff05c843157687",
-      "src_sha": "82cfda796e6db8f6ca91e114beff05c843157687"
+      "dst_sha": "6250aa99333ac0aabb4af87a65833faa40a67299",
+      "src_sha": "6250aa99333ac0aabb4af87a65833faa40a67299"
     },
     "funfleet-cli": {
-      "dst_sha": "c7812ab1af070d76b6c0bda115e10df7d597d978",
-      "src_sha": "c7812ab1af070d76b6c0bda115e10df7d597d978"
+      "dst_sha": "a7aa874ad0413f967e474896ef3e9ed6ab839efe",
+      "src_sha": "a7aa874ad0413f967e474896ef3e9ed6ab839efe"
     },
     "funfleet-client": {
-      "dst_sha": "ae1e990d01aea05a4240c3c9d0d851fbbd3e1107",
-      "src_sha": "ae1e990d01aea05a4240c3c9d0d851fbbd3e1107"
+      "dst_sha": "e69a63adf79debfd5b94b55d3c1b6b01a0ce8410",
+      "src_sha": "e69a63adf79debfd5b94b55d3c1b6b01a0ce8410"
     },
     "funfleet-core": {
-      "dst_sha": "5c1428063ba20971650342cc276b83ca3f6fd266",
-      "src_sha": "5c1428063ba20971650342cc276b83ca3f6fd266"
+      "dst_sha": "cbbcb15f5b8a472b66c61f180992432a3ca80ea9",
+      "src_sha": "cbbcb15f5b8a472b66c61f180992432a3ca80ea9"
     },
     "funfleet-dev": {
-      "dst_sha": "3c0df41dfd330ad504f72cf74cfd90f8f4c64803",
-      "src_sha": "3c0df41dfd330ad504f72cf74cfd90f8f4c64803"
+      "dst_sha": "4d001439c48b841b76e03438b4f29bd612b0927b",
+      "src_sha": "4d001439c48b841b76e03438b4f29bd612b0927b"
     },
     "funflix": {
       "dst_sha": "1ea5864a4f341af15e77c59395904773c522f276",
