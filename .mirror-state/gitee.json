@@ -303,16 +303,16 @@
       "src_sha": "9e6d1fbcd35e5907d8953f322466a9081eb3a317"
     },
     "addyosmani--agent-skills": {
-      "dst_sha": "702dac3bb2282d8c88c003acb15070e21331cd08",
-      "src_sha": "702dac3bb2282d8c88c003acb15070e21331cd08"
+      "dst_sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c",
+      "src_sha": "abeb209c43eb9fff62ab078d48c16d8d11d6257c"
     },
     "alirezarezvani--claude-skills": {
       "dst_sha": "40b19f35dbeb989f87fae219f700cbc7af635a61",
       "src_sha": "40b19f35dbeb989f87fae219f700cbc7af635a61"
     },
     "anbeime--skill": {
-      "dst_sha": "21191c2367186aa3df44107f1e114f3de8832ec4",
-      "src_sha": "21191c2367186aa3df44107f1e114f3de8832ec4"
+      "dst_sha": "5627aaa0a421693cacf53515f644f1cee0518f7b",
+      "src_sha": "5627aaa0a421693cacf53515f644f1cee0518f7b"
     },
     "andrewyng--context-hub": {
       "dst_sha": "67dcbeb2eb42c808549f08397920ad58be7c2206",
@@ -351,8 +351,8 @@
       "src_sha": "86c7e48a902b3ebab404a79489efdf16ae068773"
     },
     "ibelick--ui-skills": {
-      "dst_sha": "01f346c7d581bed9d176d423ec6abd502a924890",
-      "src_sha": "01f346c7d581bed9d176d423ec6abd502a924890"
+      "dst_sha": "57ab9d0af39e4bc22bd46aae34e085b3a99cc15c",
+      "src_sha": "57ab9d0af39e4bc22bd46aae34e085b3a99cc15c"
     },
     "jakubkrehel--skills": {
       "dst_sha": "46f3c57bdbdf8667df2722cd2ae8a2ea6fde9df6",
@@ -363,8 +363,8 @@
       "src_sha": "558baad362af1352fb24c7998d758ba15ed8d581"
     },
     "paperclipai--paperclip": {
-      "dst_sha": "6c7c73874fc93771a18cb125d9d7c455ac3d6f4d",
-      "src_sha": "6c7c73874fc93771a18cb125d9d7c455ac3d6f4d"
+      "dst_sha": "73968cd4e00cf64d8124a10f7929d6991b61f57e",
+      "src_sha": "73968cd4e00cf64d8124a10f7929d6991b61f57e"
     },
     "tt-a1i--archify": {
       "dst_sha": "4bf3d33a43a7f95e8c0af6c6194eafda4fcc8c87",
@@ -487,8 +487,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "d4e97efba04f2e2b068eb09937dba13719a4b372",
-      "src_sha": "d4e97efba04f2e2b068eb09937dba13719a4b372"
+      "dst_sha": "6e3349eafc23afe1d5cc661f9f552c9d3d6930d0",
+      "src_sha": "6e3349eafc23afe1d5cc661f9f552c9d3d6930d0"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -667,8 +667,8 @@
       "src_sha": "dd8fdfef67c5b829ae5a5b07c9d4ab439b3e5ffe"
     },
     "fundeploy": {
-      "dst_sha": "0cf47d247fbc83c4ed7de4b0f04fcd5d842278c3",
-      "src_sha": "0cf47d247fbc83c4ed7de4b0f04fcd5d842278c3"
+      "dst_sha": "059d1694ead3b57cb6269b91d9f4d0d918279e8c",
+      "src_sha": "059d1694ead3b57cb6269b91d9f4d0d918279e8c"
     },
     "fundev-api": {
       "dst_sha": "b6420b6c790e7d401531ca94bf6482370d4919e5",
@@ -1143,8 +1143,8 @@
       "src_sha": "b1f483211ec545f5eab382ec01e16a6f8d3f6053"
     },
     "packages": {
-      "dst_sha": "0d7e491972e65af7df76d6e9a25bef03b7e49f3d",
-      "src_sha": "0d7e491972e65af7df76d6e9a25bef03b7e49f3d"
+      "dst_sha": "9c443e4e4460225375ff9d45b8b7e61e86bbe93c",
+      "src_sha": "9c443e4e4460225375ff9d45b8b7e61e86bbe93c"
     },
     "paper-agent": {
       "dst_sha": "33d60a6175104ad6a2e762e96c0c9931b92c9c80",
