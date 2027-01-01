@@ -191,12 +191,20 @@
   },
   "github/farfarfun-read::gitee/farfarfun-read": {
     ".github": {
-      "dst_sha": "563650f384595c49f4ffbd0c299d6746959b3fb2",
-      "src_sha": "563650f384595c49f4ffbd0c299d6746959b3fb2"
+      "dst_sha": "c77108415915c07d99efdd6c29a3b909ae4bc41c",
+      "src_sha": "c77108415915c07d99efdd6c29a3b909ae4bc41c"
     },
     "funread": {
       "dst_sha": "1fffd10a169c191a9433be9f7c807207f6fc9e36",
       "src_sha": "1fffd10a169c191a9433be9f7c807207f6fc9e36"
+    },
+    "funread-admin": {
+      "dst_sha": "96b168fc6d6c713543d8b568369df0e16c2feda4",
+      "src_sha": "96b168fc6d6c713543d8b568369df0e16c2feda4"
+    },
+    "funread-android": {
+      "dst_sha": "98b94981528d8077f8c634626eced34d791c8fe2",
+      "src_sha": "98b94981528d8077f8c634626eced34d791c8fe2"
     },
     "funread-api": {
       "dst_sha": "750c5869058c832e5d299c2e0421c7cf4812f077",
@@ -211,8 +219,12 @@
       "src_sha": "ba5fde7dbd204c5f499d9d817abe8cab6115f9c3"
     },
     "funread-app-core": {
-      "dst_sha": "d823fe39d5143c145a88c8cd69090c36e29a03fb",
-      "src_sha": "d823fe39d5143c145a88c8cd69090c36e29a03fb"
+      "dst_sha": "aea23a1a0b43ecc918bbedd17998cca0b9f77c4b",
+      "src_sha": "aea23a1a0b43ecc918bbedd17998cca0b9f77c4b"
+    },
+    "funread-app-engine": {
+      "dst_sha": "3e96d189f21b49f378d86e0cafe5970462b66d61",
+      "src_sha": "3e96d189f21b49f378d86e0cafe5970462b66d61"
     },
     "funread-app-flutter": {
       "dst_sha": "f6182f3374d22578769b4eadc59fe2d8b03bc9d1",
@@ -223,12 +235,24 @@
       "src_sha": "543967c669fbcf3283146ee7a162f5fcbeb84b01"
     },
     "funread-client": {
-      "dst_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074",
-      "src_sha": "841cf922d9e589016ebb4d33c9b7cfd0415b8074"
+      "dst_sha": "0071c6bc5808337ab0010de85d88bd374844cb0f",
+      "src_sha": "0071c6bc5808337ab0010de85d88bd374844cb0f"
+    },
+    "funread-core": {
+      "dst_sha": "23373bdf3ab4e284973bb66b3a0e15d2ef483dc6",
+      "src_sha": "23373bdf3ab4e284973bb66b3a0e15d2ef483dc6"
     },
     "funread-dev": {
-      "dst_sha": "39f566604accef76a9cbdb06e20cbc908bb8c069",
-      "src_sha": "39f566604accef76a9cbdb06e20cbc908bb8c069"
+      "dst_sha": "2552c866752118fad19ee36c61a2d154184ef44d",
+      "src_sha": "2552c866752118fad19ee36c61a2d154184ef44d"
+    },
+    "funread-reader": {
+      "dst_sha": "94d605173db04106f3e4f62a9d8ebafb094a28f3",
+      "src_sha": "94d605173db04106f3e4f62a9d8ebafb094a28f3"
+    },
+    "funread-server": {
+      "dst_sha": "bb607fd0707fd7c5aa208470041a82aa3e9b3778",
+      "src_sha": "bb607fd0707fd7c5aa208470041a82aa3e9b3778"
     },
     "funread-web": {
       "dst_sha": "62879634f5e07646ea166bc62735177a4380bf44",
@@ -487,8 +511,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "2d31c700ad1c9d89205beba5c1a59fb31755166c",
-      "src_sha": "2d31c700ad1c9d89205beba5c1a59fb31755166c"
+      "dst_sha": "f02fc9d9fac1696c284a030ff551d96a1dad7fe3",
+      "src_sha": "f02fc9d9fac1696c284a030ff551d96a1dad7fe3"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
@@ -751,8 +775,8 @@
       "src_sha": "afcd60c89e300fb68376855656f24beac083c6a3"
     },
     "funfleet-dev": {
-      "dst_sha": "5385734fbd6460b5f0d719311e02de65eb74dcf6",
-      "src_sha": "5385734fbd6460b5f0d719311e02de65eb74dcf6"
+      "dst_sha": "daa5a7823ea9309be3d2e687356333b903d29b9f",
+      "src_sha": "daa5a7823ea9309be3d2e687356333b903d29b9f"
     },
     "funflix": {
       "dst_sha": "1ea5864a4f341af15e77c59395904773c522f276",
