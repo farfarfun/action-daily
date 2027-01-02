@@ -231,8 +231,8 @@
       "src_sha": "f6182f3374d22578769b4eadc59fe2d8b03bc9d1"
     },
     "funread-cache": {
-      "dst_sha": "543967c669fbcf3283146ee7a162f5fcbeb84b01",
-      "src_sha": "543967c669fbcf3283146ee7a162f5fcbeb84b01"
+      "dst_sha": "3bac99970cac0e3c7ebfd040e12404bff7bd92bb",
+      "src_sha": "3bac99970cac0e3c7ebfd040e12404bff7bd92bb"
     },
     "funread-client": {
       "dst_sha": "0071c6bc5808337ab0010de85d88bd374844cb0f",
@@ -243,8 +243,8 @@
       "src_sha": "23373bdf3ab4e284973bb66b3a0e15d2ef483dc6"
     },
     "funread-dev": {
-      "dst_sha": "2552c866752118fad19ee36c61a2d154184ef44d",
-      "src_sha": "2552c866752118fad19ee36c61a2d154184ef44d"
+      "dst_sha": "c8bdf8d425dfc4ea25940ffdf041b92f7ed31a8d",
+      "src_sha": "c8bdf8d425dfc4ea25940ffdf041b92f7ed31a8d"
     },
     "funread-reader": {
       "dst_sha": "94d605173db04106f3e4f62a9d8ebafb094a28f3",
@@ -257,6 +257,18 @@
     "funread-web": {
       "dst_sha": "62879634f5e07646ea166bc62735177a4380bf44",
       "src_sha": "62879634f5e07646ea166bc62735177a4380bf44"
+    },
+    "funreader": {
+      "dst_sha": "2aae5d14738a5bcc22de350a9cc6b91f57f30083",
+      "src_sha": "2aae5d14738a5bcc22de350a9cc6b91f57f30083"
+    },
+    "funreader-core": {
+      "dst_sha": "aea23a1a0b43ecc918bbedd17998cca0b9f77c4b",
+      "src_sha": "aea23a1a0b43ecc918bbedd17998cca0b9f77c4b"
+    },
+    "funreader-engine": {
+      "dst_sha": "2193dc8d26ab8b5581f92a52b232cb3c9af37c95",
+      "src_sha": "2193dc8d26ab8b5581f92a52b232cb3c9af37c95"
     },
     "legado": {
       "dst_sha": "da17bb2bed44f30b12a524c2457e32a20b16fa41",
@@ -511,8 +523,8 @@
       "src_sha": "4b59eca853778d4e7be3de26589252889c899bc5"
     },
     "action-daily": {
-      "dst_sha": "f02fc9d9fac1696c284a030ff551d96a1dad7fe3",
-      "src_sha": "f02fc9d9fac1696c284a030ff551d96a1dad7fe3"
+      "dst_sha": "3cec3da536712d67eaa80f5ba960f7026ec14262",
+      "src_sha": "3cec3da536712d67eaa80f5ba960f7026ec14262"
     },
     "cachedata": {
       "dst_sha": "07057689e2f1e5e561fa5a676191b2e32167400f",
